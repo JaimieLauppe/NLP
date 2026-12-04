@@ -5,6 +5,8 @@ import argparse
 import os
 import json
 import random
+import time
+from task import BASE_MODELS, EMOTIONS, LETTERS, INSTRUCTIONS, parse_generated_string
 from transformers import AutoTokenizer, AutoModelForCausalLM, set_seed
 from peft import PeftModel
 from tqdm import tqdm
@@ -26,14 +28,7 @@ class Generation:
         if use_bf16 and torch.cuda.is_available():
             kwargs["torch_dtype"] = torch.bfloat16
         
-        if model_name == "llama-3b-instruct":
-            mid = "meta-llama/Llama-3.2-3B-Instruct"
-        elif model_name == "qwen-0.5b-instruct":
-            mid = "Qwen/Qwen2.5-0.5B-Instruct"
-        elif model_name == "qwen-0.5b-instruct-ft-lora":
-            mid = "Qwen/Qwen2.5-0.5B-Instruct"
-        else:
-            raise ValueError(f"Model {model_name} not found")
+        mid = BASE_MODELS[model_name.replace("-ft-lora", "")]   # "<model>-ft-lora" = same base model + LoRA adapter
 
         if "ft-lora" in model_name:
             adapter_path = self.adapter_path
@@ -57,17 +52,9 @@ class Generation:
             {"role": "system", "content": instruction},
             {"role": "user", "content": f"Input: {question}\nAnswer:"},
         ]
-        t = self.tokenizer.apply_chat_template(
-            messages, add_generation_prompt=True, tokenize=True
-        )
-        if isinstance(t, torch.Tensor):
-            t = t.tolist()
-        if isinstance(t, dict):
-            t = t["input_ids"]
-        # apply_chat_template may return a nested batch of size 1
-        if len(t) > 0 and isinstance(t[0], list):
-            t = t[0]
-        return t
+        # render the chat template to text, then tokenize (works across transformers versions; newer ones return an encoding object when tokenize=True)
+        text = self.tokenizer.apply_chat_template(messages, add_generation_prompt=True, tokenize=False)
+        return self.tokenizer(text, add_special_tokens=False)["input_ids"]
 
     def _inputs(self, question: str, instruction: str) -> torch.Tensor:
         return torch.tensor([self._prompt_ids(question, instruction)], device=self.device)
@@ -168,18 +155,6 @@ class Generation:
             grouped.append(generated_strings[start : start + num_return_sequences])
         return generated_tokens, grouped
 
-def parse_generated_string(generated_string: str) -> int:
-    if "A" in generated_string:
-        return 0
-    elif "B" in generated_string:
-        return 1
-    elif "C" in generated_string:
-        return 2
-    elif "D" in generated_string:
-        return 3
-    else:
-        return -1
-
 
 if __name__ == "__main__":
     # Parse arguments
@@ -187,14 +162,20 @@ if __name__ == "__main__":
     args.add_argument("--fold", type=int, default=None)
     args.add_argument("--instruction_type", type=str, default="0-shot", choices=["0-shot", "few-shot"])
     args.add_argument("--device", type=str, default="cuda")
-    args.add_argument("--model_name", type=str, default="qwen-0.5b-instruct", choices=["qwen-0.5b-instruct", "llama-3b-instruct", "qwen-0.5b-instruct-ft-lora"])
-    args.add_argument("--input_path", type=str, default="/home/eilia/nlp1/part3/data/cross_validation_sets.pkl")
-    args.add_argument("--output_path", type=str, default="/home/eilia/nlp1/part3/predictions")
+    args.add_argument("--model_name", type=str, default="qwen-0.5b-instruct", choices=list(BASE_MODELS) + [m + "-ft-lora" for m in BASE_MODELS])
+    args.add_argument("--input_path", type=str, default="part3/data/cross_validation_sets.pkl")
+    args.add_argument("--output_path", type=str, default="part3/predictions")
     args.add_argument("--seed", type=int, default=0)
     args.add_argument("--adapter_path", type=str, default=None)
     args.add_argument("--num_examples_per_class", type=int, default=1)
     args.add_argument("--batch_size", type=int, default=16)
+    # added for Project 3: which instruction, how the demonstrations are ordered, and sampling instead of greedy decoding
+    args.add_argument("--instruction_variant", type=str, default="default", choices=list(INSTRUCTIONS))
+    args.add_argument("--demo_order", type=str, default="grouped", choices=["grouped", "shuffled"])
+    args.add_argument("--temperature", type=float, default=0.0, help="0 = greedy decoding, >0 = sample")
+    args.add_argument("--top_p", type=float, default=1.0)
     args = args.parse_args()
+    start_time = time.time()
 
     random.seed(args.seed)
 
@@ -204,9 +185,7 @@ if __name__ == "__main__":
     
     original_model_name = args.model_name.split("-ft")[0]
 
-    instruction = """You are a bot that predicts the category of a news article. 
-            The options are: (A) World, (B) Sports, (C) Business, (D) Science/Technology. 
-            Just respond with the letter of the category (A/B/C/D)."""
+    instruction = INSTRUCTIONS[args.instruction_variant]   # (the instruction text lives in task.py, also used for fine-tuning)
     if args.instruction_type == "few-shot":
         # We use 1 sampled instance from each class from the training set to create the few-shot examples
         examples_folds = {}
@@ -215,18 +194,20 @@ if __name__ == "__main__":
             examples_text = "Here are some examples of inputs and outputs:\n"
             examples = data["training"]
             
-            #Sample 1 example from each class
+            #Sample num_examples_per_class examples from each class
             gold_labels = [x[1] for x in examples]
-            unique_labels = list(set(gold_labels))
-            # Match instruction / user turn / fine-tuning: Answer: + letter A/B/C/D
-            map_label_to_letter = {0: "A", 1: "B", 2: "C", 3: "D"}
+            unique_labels = sorted(set(gold_labels))
+            chosen = []
             for l in unique_labels:
-                index_for_class = [i for i, x in enumerate(gold_labels) if x == l]   
-                chosen_index = random.sample(index_for_class, args.num_examples_per_class)
-                letter = map_label_to_letter[l]
-                examples_text += f"Input: {examples[chosen_index[0]][0]}\nAnswer: {letter}\n"
-            
-            examples_folds[fold] = instruction + examples_text
+                index_for_class = [i for i, x in enumerate(gold_labels) if x == l]
+                chosen += random.sample(index_for_class, args.num_examples_per_class)
+            if args.demo_order == "shuffled":   # default: demonstrations grouped by class
+                random.shuffle(chosen)
+            # Match instruction / user turn / fine-tuning: Answer: + letter A-G
+            for i in chosen:
+                examples_text += f"Input: {examples[i][0]}\nAnswer: {LETTERS[examples[i][1]]}\n"
+
+            examples_folds[fold] = instruction + "\n" + examples_text
             print(examples_folds)
     elif args.instruction_type != "0-shot":
         raise ValueError(f"Instruction type {args.instruction_type} not found")
@@ -244,7 +225,10 @@ if __name__ == "__main__":
             sentences = [s for s, _ in batch]
             labels = [l for _, l in batch]
 
-            _, generated_strings = gen.generate_greedy_batch(sentences, instruction)
+            if args.temperature > 0:   # sampling instead of greedy decoding
+                _, generated_strings = gen.generate_samples_batch(sentences, instruction, seed=seed, temperature=args.temperature, top_p=args.top_p)
+            else:
+                _, generated_strings = gen.generate_greedy_batch(sentences, instruction)
 
             for offset, (sentence, label, generated_string) in enumerate(
                 zip(sentences, labels, generated_strings)
@@ -364,3 +348,8 @@ if __name__ == "__main__":
                 gen, sets[0][args.fold]["validation"], predictions, args.fold, instruction,
                 seed=args.seed, batch_size=args.batch_size,
             )
+
+    # Added for Project 3: cost of this run (for the resource comparison); not matched by evaluate_predictions
+    with open(os.path.join(args.output_path, f"meta_{args.model_name}-{args.instruction_type}.json"), "w") as f:
+        json.dump({"seconds": time.time() - start_time, "max_gpu_memory_gb": torch.cuda.max_memory_allocated() / 2**30 if torch.cuda.is_available() else 0,
+                   "n_examples": sum(len(p) for p in predictions.values()), "args": vars(args)}, f, indent=2)

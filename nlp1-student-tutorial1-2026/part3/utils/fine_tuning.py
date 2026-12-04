@@ -3,6 +3,8 @@ import random
 import pickle
 import os
 import json
+import time
+from task import BASE_MODELS, LETTERS, INSTRUCTIONS
 
 from datasets import Dataset
 import torch
@@ -24,12 +26,7 @@ class FineTuning:
         if self.use_bf16 and torch.cuda.is_available():
             kwargs["torch_dtype"] = torch.bfloat16
         
-        if self.model_name == "llama-3b-instruct":
-            mid = "meta-llama/Llama-3.2-3B-Instruct"
-        elif self.model_name == "qwen-0.5b-instruct":
-            mid = "Qwen/Qwen2.5-0.5B-Instruct"
-        else:
-            raise ValueError(f"Model {self.model_name} not found")
+        mid = BASE_MODELS[self.model_name]
 
         self.tokenizer = AutoTokenizer.from_pretrained(mid)
         if self.tokenizer.pad_token is None:
@@ -78,13 +75,8 @@ class FineTuning:
         self.model.print_trainable_parameters()
 
     def _create_text_from_example(self, example):
-        instruction = """You are a bot that predicts the category of a news article. 
-        The options are: (A) World, (B) Sports, (C) Business, (D) Science/Technology. 
-        Just respond with the letter of the category (A/B/C/D).\n\n"""
-
-        #{0: "World", 1: "Sports", 2: "Business", 3: "Science/Technology"}
-        map_label_to_topic = {0: "A", 1: "B", 2: "C", 3: "D"}
-        topic = map_label_to_topic[example[1]]
+        instruction = INSTRUCTIONS["default"]   # same text as generate.py uses (task.py)
+        topic = LETTERS[example[1]]             # label id -> letter A-G
 
         instance = f"Input: {example[0]}\nAnswer:"
         datapoint = [{"role": "system", "content": f"{instruction}"},
@@ -129,14 +121,13 @@ class FineTuning:
         tokenized_training_dataset = tokenized_training_dataset.with_format("torch")
         tokenized_validation_dataset = tokenized_validation_dataset.with_format("torch")
 
-        # Create the data collator
-        data_collator = DataCollatorForLanguageModeling(tokenizer=self.tokenizer, mlm=False)
-
         # Train the LoRA adapter
         trainer = SFTTrainer(model=self.model, args=self.training_args, train_dataset=tokenized_training_dataset, 
-                            eval_dataset=tokenized_validation_dataset, data_collator=data_collator, processing_class=self.tokenizer)
+                            eval_dataset=tokenized_validation_dataset, processing_class=self.tokenizer)  # default collator: pads input_ids/attention_mask/labels (newer TRL adds a labels column, which the explicit LM collator cannot pad)
 
+        start_time = time.time()
         trainer.train()
+        train_seconds = time.time() - start_time
 
         # Save train/eval losses logged during training
         fold_dir = f"{output_dir}/{self.model_name}-fold-{fold}"
@@ -154,6 +145,11 @@ class FineTuning:
         meta_data["lora_config"] = self.lora_config.__dict__
         meta_data["model_name"] = self.model_name
         meta_data["fold"] = fold
+        # cost of the training (for the resource comparison)
+        meta_data["train_seconds"] = train_seconds
+        meta_data["max_gpu_memory_gb"] = torch.cuda.max_memory_allocated() / 2**30 if torch.cuda.is_available() else 0
+        meta_data["trainable_parameters"] = sum(p.numel() for p in self.model.parameters() if p.requires_grad)
+        meta_data["total_parameters"] = sum(p.numel() for p in self.model.parameters())
 
         with open(f"{fold_dir}/meta_data.json", "w") as f:
             json.dump(meta_data, f, indent=2, default=str)
@@ -167,9 +163,9 @@ if __name__ == "__main__":
     args.add_argument("--fold", type=int, default=None)
     args.add_argument("--device", type=str, default="cuda")
     args.add_argument("--model_name", type=str, default="qwen-0.5b-instruct")
-    args.add_argument("--input_path", type=str, default="/home/eilia/nlp1/part3/data/cross_validation_sets.pkl")
+    args.add_argument("--input_path", type=str, default="part3/data/cross_validation_sets.pkl")
     args.add_argument("--use_bf16", action=argparse.BooleanOptionalAction, default=True)
-    args.add_argument("--output_dir", type=str, default="/home/eilia/nlp1/part3/lora-models")
+    args.add_argument("--output_dir", type=str, default="part3/lora-models")
     args.add_argument("--seed", type=int, default=0)
     args.add_argument("--num_train_epochs", type=int, default=1)
     args.add_argument("--per_device_train_batch_size", type=int, default=64)
