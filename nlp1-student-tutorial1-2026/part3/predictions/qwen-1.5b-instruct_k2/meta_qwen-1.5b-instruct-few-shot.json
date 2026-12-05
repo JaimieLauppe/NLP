@@ -1,0 +1,21 @@
+{
+  "seconds": 193.5566143989563,
+  "max_gpu_memory_gb": 3.924861431121826,
+  "n_examples": 7516,
+  "args": {
+    "fold": null,
+    "instruction_type": "few-shot",
+    "device": "cuda",
+    "model_name": "qwen-1.5b-instruct",
+    "input_path": "/gpfs/home1/scur0072/nlp1/part3/data/cross_validation_sets.pkl",
+    "output_path": "/gpfs/home1/scur0072/nlp1/part3/predictions/qwen-1.5b-instruct_k2",
+    "seed": 0,
+    "adapter_path": null,
+    "num_examples_per_class": 2,
+    "batch_size": 16,
+    "instruction_variant": "default",
+    "demo_order": "grouped",
+    "temperature": 0.0,
+    "top_p": 1.0
+  }
+}
