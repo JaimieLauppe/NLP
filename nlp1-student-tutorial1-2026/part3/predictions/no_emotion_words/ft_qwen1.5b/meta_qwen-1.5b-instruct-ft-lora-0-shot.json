@@ -1,0 +1,21 @@
+{
+  "seconds": 70.21806764602661,
+  "max_gpu_memory_gb": 3.2884631156921387,
+  "n_examples": 7516,
+  "args": {
+    "fold": null,
+    "instruction_type": "0-shot",
+    "device": "cuda",
+    "model_name": "qwen-1.5b-instruct-ft-lora",
+    "input_path": "/gpfs/home1/scur0072/nlp1/part3/data/no_emotion_words.pkl",
+    "output_path": "/gpfs/home1/scur0072/nlp1/part3/predictions/no_emotion_words/ft_qwen1.5b",
+    "seed": 0,
+    "adapter_path": "/gpfs/home1/scur0072/nlp1/part3/lora-models/ft_qwen-1.5b-instruct",
+    "num_examples_per_class": 1,
+    "batch_size": 16,
+    "instruction_variant": "default",
+    "demo_order": "grouped",
+    "temperature": 0.0,
+    "top_p": 1.0
+  }
+}

@@ -1,0 +1,4802 @@
+{
+    "0": {
+        "sentence": "i happened to see the videotape movie this is america part one at my friends place",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 0
+    },
+    "1": {
+        "sentence": "i wonder how genentech feel about a hostile takeover by its global partner",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "2": {
+        "sentence": "im feeling awfully spiteful right now",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "3": {
+        "sentence": "i cannot in good conscience encourage my young kids read stuff from someone i feel is so vile no matter how good it is",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "4": {
+        "sentence": "i feel like when nikolas gets here im going to have such a rude wake up call",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "5": {
+        "sentence": "im feeling really agitated for some reason i think its coz im confused",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "6": {
+        "sentence": "i feel agitated and simply irritated",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "7": {
+        "sentence": "i feel the market is in a somewhat dangerous position for traders who end up on the wrong side right now",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "8": {
+        "sentence": "i haven t been able to shake this akward and unusual feeling i feel irritable and space out all the time feels like i was surged as well as my computer",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "9": {
+        "sentence": "i did feel like their relationship seemed a little rushed though",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "10": {
+        "sentence": "i don t like it when things feel as if they re being rushed",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "11": {
+        "sentence": "i dunno the word im even looking for i guess because im not exactly how i feel im selfish i know",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 0
+    },
+    "12": {
+        "sentence": "i feel like i m going to break at any second and become as mad and deranged a la helena bonham carter in sweeney todd",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "13": {
+        "sentence": "i simply can t help but feel dissatisfied after reading glancing through each",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 0
+    },
+    "14": {
+        "sentence": "i never kissed a guy because every time i d try i d freak out and feel disgusted",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "15": {
+        "sentence": "i feel really pissed off justanswer",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "16": {
+        "sentence": "i felt doubtful and the image that popped into my mind was of dealing with a big knot in my shoelace and then feeling frustrated",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "17": {
+        "sentence": "i feel like uninstalling skype deactivateing all of my facebook amp hatena accounts since im becoming a hateful person amp i dont want to get any worse than i am right now",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 0
+    },
+    "18": {
+        "sentence": "heated discussion with spouse concerning new house",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "19": {
+        "sentence": "i feel insulted as if he feels he doesn t have to work for my money anymore he can put out anything people will buy it and radio will find something to play just because its him",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "20": {
+        "sentence": "i sat there cold i flashed back to going to the hockey city classic and the degree weather and it feeling just as cold even though there was about a degree difference this night",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "21": {
+        "sentence": "i kept crying or feeling cranky",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "22": {
+        "sentence": "i love the feeling of the cold nipping at my nose while im in warm clothes",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "23": {
+        "sentence": "i feel less bitchy in the morning",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "24": {
+        "sentence": "i feel that spitting on somebody is the most vicious kind of disrespect that you can do he said",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "25": {
+        "sentence": "i still do a little floor workout because otherwise i feel antsy or cranky",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "26": {
+        "sentence": "i was feeling frustrated and tired today",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "27": {
+        "sentence": "i feel as if there is anyone who really understands the insincere motives of females its me",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 0
+    },
+    "28": {
+        "sentence": "i look at your kids i feel jealous sure",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "29": {
+        "sentence": "im supposed to be excited about my tattoo today but instead all im feeling is pissed off",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "30": {
+        "sentence": "i feel grumpy to wake up so early",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "31": {
+        "sentence": "i like to be comfortable and usually silence helps although at times i absolutely need music and a couple of hours off just so that i don t feel rushed",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "32": {
+        "sentence": "i feel attacked or insulted it is helpful to realize that the idea of attack is alive and well in my own mind",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "33": {
+        "sentence": "i feel completely rude with not keeping up with some of you over the course of the year but it has been a mightily busy one",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "34": {
+        "sentence": "i talk about in this essay is that people feel differently about poetry when they re angry or sad",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "35": {
+        "sentence": "i feel it more when i see you not bothered",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "36": {
+        "sentence": "i don t know about you but that feeling of powerlessness of not being in control sends me in a mad tizzy for the haagen dazs",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "37": {
+        "sentence": "i also find it the most challenging to wrap up a story that brings good closure and a conclusion that doesn t leave that reader feeling cheated or rushed",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "38": {
+        "sentence": "i could vocalize my feelings here i would put in a sarcastic great",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 0
+    },
+    "39": {
+        "sentence": "i feel hated i feel angry i feel very sad i feel like im going to be abandoned i feel angry because i abandoned someone but in reality no one at this age can expect that neither party will be abandoned",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 0
+    },
+    "40": {
+        "sentence": "i start to feel myself become irritated when conversing with him",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "41": {
+        "sentence": "i still feel like the debate was vicious on both sides",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "42": {
+        "sentence": "im feeling pissed off about my aac or feeling kind of miserable and frustrated with life this whole week",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "43": {
+        "sentence": "i see those forms that i havent do yet i just feel very agitated",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "44": {
+        "sentence": "i just wanted to apologize to you because i feel like a heartless bitch",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "45": {
+        "sentence": "i dropped off the script and left feeling dissatisfied with myself",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "46": {
+        "sentence": "i already feel like i fucked up though because i dont usually eat at all in the morning",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 0
+    },
+    "47": {
+        "sentence": "i tasted some hari raya cookies and feeling greedy i would go and prebook their kueh makmur and tart because i know their hygiene standard and ingredients",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "48": {
+        "sentence": "i feel like a stubborn year old",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "49": {
+        "sentence": "i feel as a person and a politician i cannot allow dogs to run around on our streets that are more dangerous than others",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "50": {
+        "sentence": "i was feeling all resentful that id been given such a boring assignment and",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "51": {
+        "sentence": "i just couldnt shake the feeling that he is being left out somehow and i sort of hated that i had done this to him",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "52": {
+        "sentence": "i was feeling quite impatient and must have hit the ad because thats when my internet died and vista virus pro started to bother me",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "53": {
+        "sentence": "i feel like a dangerous animal as i prowl out of the jungle and onto the warm sand of this deserted island",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "54": {
+        "sentence": "i want to find peace because there are so many things going on in the world that affect so many others and i feel selfish for being so sad four years later",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 0
+    },
+    "55": {
+        "sentence": "i am feeling rushed or overwhelmed to have the perfect house that my brain explodes and all proper decision making skills get lost in the debris",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "56": {
+        "sentence": "i cant even get through schindlers list much less see the actual death chambers and feel the ghosts of the tortured around me",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "57": {
+        "sentence": "i feel irritated and helpless",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "58": {
+        "sentence": "i feel so disgusted with myself for feeling the way i do",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "59": {
+        "sentence": "i feel like i m so distracted by silly things like twitter that i can spend an entire evening with the kids and not actually hear a thing that they re saying",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "60": {
+        "sentence": "im home i can feel how the cold has seeped into my arms and legs",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "61": {
+        "sentence": "i am not hausa but i feel offended especially as the crazy motorcyclist who is now getting up from the ground like nothing happened bears no resemblance to anyone from the north",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "62": {
+        "sentence": "i feel like i only get mad if i think someones doing something thats really unjust",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "63": {
+        "sentence": "i feel furious on your behalf",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "64": {
+        "sentence": "i diss a bag only when i m feeling grouchy because of the lack of any inspiration whatsoever when it comes to fug bags but today i m not grouchy and it still sets me of which means this is a big deal",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 0
+    },
+    "65": {
+        "sentence": "i often feel fucked regardless",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "66": {
+        "sentence": "i finally fell asleep feeling angry useless and still full of anxiety",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "67": {
+        "sentence": "i knew i was feeling agitated irritated and depressed all at the same time",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 0
+    },
+    "68": {
+        "sentence": "i feel petty for thinking like i have i feel stupid that i let things get to me so easily",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "69": {
+        "sentence": "i feel like i am i the only one out there who is as angry as i am about suffering such loss about stupid cancer about unfairness about what is even though nothing about it is right",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "70": {
+        "sentence": "i often feel angry or wound up about all the injustices and while the concerns are important and taking action is worthwhile existing in a constant state of feeling over wound cant be healthy",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "71": {
+        "sentence": "i feel a bit stressed because it feels like im supposed to do something all the time and that i should be reading now",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "72": {
+        "sentence": "i almost always feel dissatisfied with novels after i finish them",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "73": {
+        "sentence": "i really thought i was because i liked what i was feeling when in all actuality i hated his personality",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 0
+    },
+    "74": {
+        "sentence": "i get frustrated that unresolved issues from my past have had a severe negative effect on my behavior and feel he must be angry that i have not resolved them by now",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "75": {
+        "sentence": "i feel it was very rude to put a camera that close to anybody s face in any situation",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "76": {
+        "sentence": "i feel like there s a reason to buy another tom petty record",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 0
+    },
+    "77": {
+        "sentence": "i hurt their feelings for refusing to listen to their spiteful hurtful sniping at others",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "78": {
+        "sentence": "i would save it for the next time im feeling cranky or irritable then spray some lightly behind my ears",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 0
+    },
+    "79": {
+        "sentence": "sometime back another girl who was in terms with my exboyfriend came to shout at me at twelve midnight it was because she thought i was still interested in the boy",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "80": {
+        "sentence": "im feeling really out of place and irritated",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "81": {
+        "sentence": "when i happen to witness some sadistic acts",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "82": {
+        "sentence": "i can imagine someone feeling jealous lonely or scared",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "83": {
+        "sentence": "i feel too greedy to actually ask them",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "84": {
+        "sentence": "i feel that someone is being rude or has wrongly done something to me i lose it",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "85": {
+        "sentence": "i was still feelin kind of irritable and funky from the day before but so it goes",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "86": {
+        "sentence": "i guess she didnt feel the need to rescue her son from the vicious man eaters",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "87": {
+        "sentence": "i was feeling angry and jealous and deceived",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "88": {
+        "sentence": "i feel a little calmer im more irritable and impatient than before",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "89": {
+        "sentence": "i actually thought i would feel bothered being their since ehb and the other woman ow spent quite a bit of time together there but i didnt feel much of anything",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "90": {
+        "sentence": "i feel bitchy saying it but i think that next saturday i just want to be alone",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "91": {
+        "sentence": "im not the one who feel bothered about this",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 0
+    },
+    "92": {
+        "sentence": "i feel angered because it makes me feel like somewhat of a liar",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "93": {
+        "sentence": "i ask about his wife annulment case he feels so irritated and kept on telling me it is on the process",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "94": {
+        "sentence": "i feel irritated to have missed out direct instruction from master lee is never to be passed up casually i have to admit my body just feels like it needs the rest",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "95": {
+        "sentence": "i waited in line longer than usual i didnt feel impatient that my business was delayed i listened to the master about why this was occurring and how i could be of service during that moment",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 0
+    },
+    "96": {
+        "sentence": "i feel guilt that i was cranky last night and didn t fully embrace my evening alone with the boy",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "97": {
+        "sentence": "i met them great people but i have a feeling i may have unintentionally offended them",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "98": {
+        "sentence": "i remember feeling very very violent and very disgusted the oscar winner tells access hollywood",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "99": {
+        "sentence": "i go from your presence from praying for wisdom and patience and feel so instantly furious",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "100": {
+        "sentence": "i wrote maybe a truth because i want to tell one guy something and i am afraid to tell him how i feel because he pissed me off",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "101": {
+        "sentence": "i know i dont live in new york anymore but i feel so outraged that this could happen in my city",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "102": {
+        "sentence": "im feeling rather cranky and impatient with my little one",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "103": {
+        "sentence": "i had never read the posts i never would have spent the emotional and mental energy to argue with them in my head or feel irritated by them",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 0
+    },
+    "104": {
+        "sentence": "i feel irritable supersensitive",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "105": {
+        "sentence": "i feel the eyes of many turn away disgusted by the self indulgence the audacity of a british woman to admit this point of failure",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "106": {
+        "sentence": "i feel rather stressed for the preparations for prom night",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "107": {
+        "sentence": "i think youre being a dick bitch id just walk away instead of laying out everything i feel when im pissed i shut down and look out the window in steely silence",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 0
+    },
+    "108": {
+        "sentence": "i can go on not saying anything and feeling petty but it seems that this load is gettin heavy",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "109": {
+        "sentence": "i am feeling very irate right now because i have to wait for another one fucking month just to get my hair done",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "110": {
+        "sentence": "i don t feel resentful i feel guilty",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "111": {
+        "sentence": "i would feel so pissed off",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "112": {
+        "sentence": "i feel so selfish wanting him home his help getting the girls to bed",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "113": {
+        "sentence": "i came out of the airport that makes me feel irritable uncomfortable and even sadder",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 0
+    },
+    "114": {
+        "sentence": "i am very sad you feel distracted but i am not participating in the relationship you think we have",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 0
+    },
+    "115": {
+        "sentence": "i woke up feeling grumpy tired unhappy and just plain sick of things",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "116": {
+        "sentence": "i was incredibly youthful in my employment in which i had been angry stay when i was feeling i had been offended simply because i wasnt the professional decided on",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "117": {
+        "sentence": "i have even a time or two found myself feeling a bit jealous of the mothers who had perfect babies who have been sleeping through the night since they were three months old and speaking in sentences by age two",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "118": {
+        "sentence": "i compare it to mine i feel irritated but i tried to be realistic to calm my self down",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "119": {
+        "sentence": "i go to the church service not youth i feel like im hated and i know im not the only one",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 0
+    },
+    "120": {
+        "sentence": "ive come to appreciate in the uk where the general lack of chilli and other spicy foods usually leaves me feeling somewhat appalled",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "121": {
+        "sentence": "i had a good day but right now im feeling pretty irritable for no real reason meaning nothing significant happened to make me feel annoyed",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "122": {
+        "sentence": "i feel was where i fucked up a bit and something i wish i could change",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "123": {
+        "sentence": "getting a low grade on my physics midterm",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "124": {
+        "sentence": "i write i feel a little dissatisfied",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "125": {
+        "sentence": "i feel there are dangerous games or activities",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "126": {
+        "sentence": "i needed but i m feeling greedy",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "127": {
+        "sentence": "i think its the case that whether people like anne coulter or ed schultz really feel as outraged as they do their viewers most certainly do feel that kind of outrage and anger about the substance of their collective tirades",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "128": {
+        "sentence": "i feel hated i feel like i dont belong and more and more i feel that i want to die",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 0
+    },
+    "129": {
+        "sentence": "i know you contributed to my success but i am just feeling petty enough today to ignore those contributions",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "130": {
+        "sentence": "i feel like if i was here long enough i would have my emotions back b c i could either be so stressed out by the people that i cant hide my emotions or that i would have my support back and feeling would be safe again esp without uw school work",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "131": {
+        "sentence": "i have no idea why but i get gastric pain when i feel stressed up",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 0
+    },
+    "132": {
+        "sentence": "i vividly remember feeling so offended that she would even dream such a thing could be a choice",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "133": {
+        "sentence": "i remember consistently feeling dissatisfied with my progress",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "134": {
+        "sentence": "i could have checked it down to the back and i feel like i got greedy and took a shot at the endzone and didn t throw the right ball i wanted to throw and then it got picked off",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "135": {
+        "sentence": "i stop feeling so mad i ll stop behaving like this",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 0
+    },
+    "136": {
+        "sentence": "i think i have a right to know if my neighbour can t see if i m feeling envious or embarrassed or can t tell the difference between the don t walk guy from the walk guy",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "137": {
+        "sentence": "i help my daughter when she is feeling angry",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 0
+    },
+    "138": {
+        "sentence": "i have a feeling often and often that its dangerous to wait for things that if you wait for things they only go further and further away",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "139": {
+        "sentence": "i was somewhat coerced into this blog review so i feel a bit rushed and flustered",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "140": {
+        "sentence": "i truly feel i am irate",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "141": {
+        "sentence": "im starting to not buy the whole everything happens for a reason bit or god has a plan b c i feel that god is love and theres no way that he would torture me and other women like weve been tortured dealing w fertility issues",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 0
+    },
+    "142": {
+        "sentence": "im not feeling pissed off about picking up those toys",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 0
+    },
+    "143": {
+        "sentence": "i feel that i worry too much and much on petty things like",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "144": {
+        "sentence": "i may not be completely sure on a lot of things but i am a very opinionated person and when i have opinions on something i feel very strongly about them and i can be very stubborn when it comes to them especially when it comes to politics",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "145": {
+        "sentence": "i always feel rushed during these emails which i dont like but asa este",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "146": {
+        "sentence": "i feel that it is a little dangerous to let scientists be independently funded while working in these communal labs with no supervision or regulation",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "147": {
+        "sentence": "i viewed all that stuff at the bottom and deciding i was going to come back when i am feeling bitchy just so i could list that as my mood i felt like an ice cream sandwich",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "148": {
+        "sentence": "im feeling awfully irritated and worried and for a few good reasons",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "149": {
+        "sentence": "i wake up ill feel really really mad",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "150": {
+        "sentence": "i was feeling a bit rushed and the kitchen has just been cleaned so i mixed up in the blender which i find works just as well provided your butter is really cold and you dont over do the pulse",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "151": {
+        "sentence": "i get home i laze around in my pajamas feeling grouchy",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "152": {
+        "sentence": "i also didnt feel i could be mad at god because i know inside me that god does nothing without a purpose",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "153": {
+        "sentence": "i truly feel but its somehow not enough for me to hate him or to get mad",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 0
+    },
+    "154": {
+        "sentence": "i don t feel stressed",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 0
+    },
+    "155": {
+        "sentence": "at a certain situation i felt myself neglected and undeservedly harmed",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "156": {
+        "sentence": "i was going crazy thank god i have a craving for fruits and chocolate it made me go out in the cold with a gross wind blowing in my neck feeling mad and angry and crappy",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "157": {
+        "sentence": "ive always heard choose one feauture to play up eyes or lips then tone down the other feautures and i love this rule i feel envious of selena here she is soo pretty she has lovely dark hair and great eyes she can wear such a wide colour range",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 0
+    },
+    "158": {
+        "sentence": "i feel that if he hadnt appeared out of nowhere and distracted me i would have noticed the light change and none of this would have happened",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "159": {
+        "sentence": "i feel insulted by this technique which is also proven to be one of the worst for educating because i already read the slide faster than he was able to speak",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "160": {
+        "sentence": "i feel a violent tug at my eye socket",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "161": {
+        "sentence": "i feel that i dont have to get so envious",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "162": {
+        "sentence": "i was feeling pretty cranky and down and all i could think of what how much better i feel when i cut my hair off",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "163": {
+        "sentence": "i feel that it is extremely dangerous for her to be wandering out to sea",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 0
+    },
+    "164": {
+        "sentence": "i also feel that i am often a burden and in the way more than anything as a nursing student to the other nurses yet i must remember that while some may be grumpy at our presence everyone has to learn somewhere and boo friggety hoo if some medical personnel are irritated by the nursing students",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "165": {
+        "sentence": "i hear you loud and clear that this is an important issue for you but in the grand scheme of things i cant help but feel that this is so petty",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 0
+    },
+    "166": {
+        "sentence": "i feel stubborn and strong and ready to fight this disease",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 0
+    },
+    "167": {
+        "sentence": "im not feeling obnoxious with myself anymore",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 0
+    },
+    "168": {
+        "sentence": "i feel i am quite mad",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "169": {
+        "sentence": "i always get that feeling that i got one kids more than another and it is vicious",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "170": {
+        "sentence": "i am feeling rather bitter and rather defeated over a multitude of subjects but lets talk about the main one",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "171": {
+        "sentence": "i feel time is running out so i m not bothered with myself now",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 0
+    },
+    "172": {
+        "sentence": "i do feel irritated at times because he tried to hold me and stuff ill push away or not throw temper and shout at him",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "173": {
+        "sentence": "i have a reminder of the joy and peace i feel in his arms i am tortured",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 0
+    },
+    "174": {
+        "sentence": "i feel like im being greedy when i say i want more money",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "175": {
+        "sentence": "im good at hiding my true feelings or blurting them out in sarcastic tones",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 0
+    },
+    "176": {
+        "sentence": "i felt the sadness and remorse we are supposed to feel when we realize we have wronged someone corinthians",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 0
+    },
+    "177": {
+        "sentence": "i think about the things ive said and the stuff i have done it makes me feel disgusted in myself when i should be making you happy and smile which i was far from doing",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "178": {
+        "sentence": "i feel that we are heading for an abyss that has been created by the greedy the too greedy and the far too greedy",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "179": {
+        "sentence": "i would feel a violent stab of loneliness",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 0
+    },
+    "180": {
+        "sentence": "i feel stressed frequently",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "181": {
+        "sentence": "im feeling a bit greedy",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "182": {
+        "sentence": "i wake up every morning excited about breakfast rather than feeling like i cant be bothered",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 0
+    },
+    "183": {
+        "sentence": "i can get to the bottom of this feeling and not just berate myself for feeling dissatisfied",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "184": {
+        "sentence": "i feel sooo bitchy that i made out with devin",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "185": {
+        "sentence": "i even get jealous when my bf speaks to his best friend who is a girl and also friend of mine but i listen and understand their friendship because my trust towards my bf is higher than me feeling jealous",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "186": {
+        "sentence": "i was a child i stole rmb from my grandfather maternal and i feel i exceptionally wronged him",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "187": {
+        "sentence": "when i heard about the way a parent of a friend had mistreated him",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "188": {
+        "sentence": "ive reserved the right to feel all stubborn and powerless about it",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "189": {
+        "sentence": "i feel so damn fucking disgusted violated and hurt and angry and everything",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "190": {
+        "sentence": "i whipped my stuff up from my station and fled to the underbelly of grand central desperate to find a subway map feeling disgusted with how upset i was over my frazzle y meltdown",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 0
+    },
+    "191": {
+        "sentence": "i feel a bit stressed even though all the things i have going on are fun",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "192": {
+        "sentence": "i didnt really want to talk about it with anyone because its kind of selfish and i feel that id rather ignore it than to be selfish about it",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 0
+    },
+    "193": {
+        "sentence": "i feel though its pretty dangerous to to apply one strategy to match",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 0
+    },
+    "194": {
+        "sentence": "i feel bitter and just honkerblonked off in general",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "195": {
+        "sentence": "i feel like every day is a blur of running being irritated with my son and doing something pertaining to making dinn",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "196": {
+        "sentence": "i feel jealous becasue i wanted that kind of love the true connection between two souls and i wanted that",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "197": {
+        "sentence": "i like the kickoffs to borrow an expression from an englishman i know because i don t feel rushed in the morning",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 0
+    },
+    "198": {
+        "sentence": "i was dreading it and feeling irritable",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 0
+    },
+    "199": {
+        "sentence": "i like her too much to feel as if im being obnoxious and getting involved into somethign that has nothing to do with me",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 0
+    },
+    "200": {
+        "sentence": "i feel so nervous about being around people being with someone",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "201": {
+        "sentence": "i wont discuss any further made me feel really restless",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "202": {
+        "sentence": "i was thinking that i might be ready but was feeling unsure of my assessment",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "203": {
+        "sentence": "i was out shopping with a friend the other day and she asked how i was feeling about the book coming out and i said i was terrified and she asked why",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "204": {
+        "sentence": "i started to feel so overwhelmed",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "205": {
+        "sentence": "i just woke up from my nap and i feel extremely agitated and grumpy",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "206": {
+        "sentence": "i feel today i feel a little bit overwhelmed",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "207": {
+        "sentence": "i woke up this morning wanting to cry and the feeling hasnt been shaken yet",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "208": {
+        "sentence": "i would feel helpless feeling of wronged frustrated and misunderstood",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "209": {
+        "sentence": "i felt low at this point with missing people i know and i love but feeling helpless to do it",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "210": {
+        "sentence": "i had just hiked up and down a long steep hillside loaded with grass and bushes so i was feeling pretty doubtful id be able to find it",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "211": {
+        "sentence": "i feel paranoid that every time i log onto facebook or attend church that im about to find out yet another friend is pregnant",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "212": {
+        "sentence": "i feel like hes scared of a good thing and is sabotaging right now and maybe if i give him space hell come back but i feel like hes had so much space and still doesnt feel like its enough",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "213": {
+        "sentence": "i feel agitated i become easily overwhelmed",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "214": {
+        "sentence": "i feel like i m trying to convince the most skeptical disbelieving person in the world that yes i really do have bipolar disorder",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "215": {
+        "sentence": "ive had a few moments the past couple of days were i feel so restless like i need to be moving around constantly",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "216": {
+        "sentence": "i want to come out about it but i feel so reluctant for some reason",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "217": {
+        "sentence": "i cant help but feel suspicious of everything",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "218": {
+        "sentence": "ive got all those books and i feel reluctant to sell them",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "219": {
+        "sentence": "i generally only post on this site when im feeling completely overwhelmed and i need a space to vent about the perils of law school however lately ive been laughing my way to the law library like a kind of deranged film villian oh this is far too easy",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 2
+    },
+    "220": {
+        "sentence": "i have a heart to serve to better their situation but in that moment i feel so helpless",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "221": {
+        "sentence": "i was actually feeling very distressed",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "222": {
+        "sentence": "i was cleaning up the place and about minutes in i started feeling paranoid and what i can only assume is the beginning of a psychotic episode",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "223": {
+        "sentence": "i began having them several times a week feeling tortured by the hallucinations moving people and figures sounds and vibrations",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "224": {
+        "sentence": "im feeling a bit less anxious about it all now and im actually starting to look forward to the challenge of the big event",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "225": {
+        "sentence": "i want to be able to leave my house on my own without feeling terrified and im going to work on this every day",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "226": {
+        "sentence": "i feel i will never escape something drawing attention to my forehead when distressed because i imagine old age will turn the scrunching into permanent wrinkles",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "227": {
+        "sentence": "my mother did not come home till late at night ages ago anyway if i dont know where my parents are and when theyll be back i start thinking that perhaps they have had an accident and are perhaps dead",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "228": {
+        "sentence": "i could feel what was going to happen at the very end but it still startled me",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "229": {
+        "sentence": "i would throw things and feel terrified and agitated",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "230": {
+        "sentence": "i feel very uncomfortable around people with down syndrome",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "231": {
+        "sentence": "i thought i would feel apprehensive about it i was surprisingly comfortable while he was gone",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "232": {
+        "sentence": "ive been feeling a bit overwhelmed with the whole marathon idea lately",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "233": {
+        "sentence": "i would cry scream kick at the door and feel terrified",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "234": {
+        "sentence": "i don t have to go around questioning broads or feeling suspicious",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 2
+    },
+    "235": {
+        "sentence": "i wasn t feeling reluctant because i was spending money we don t really have an ipad at x price is way out of the question",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "236": {
+        "sentence": "i chose to share that little personal snippet in my phone because i know i m not the only one that feels this way and i know i m not the only one that was petrified to face it",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "237": {
+        "sentence": "i feel uncertain of how i can keep my personal development of fitness and health going in the right direction",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "238": {
+        "sentence": "i am not a regular member of this group meaning that i do not follow whats going on very often and also i feel a bit shy in budding in when i do not have much to say but today i have a request for you people",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "239": {
+        "sentence": "i admit that with all the thoughts that go through my head i feel doubtful at times coz im scared",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "240": {
+        "sentence": "i remember me and my mum crying holding ourselves against a door while he tried to break it down and feeling terrified",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "241": {
+        "sentence": "i really am feeling skeptical about politicians lately and all of the tomfoolery and shenanigans that are going on in washington so it s nice to read a book that is about that subject and about some people taking action though no i don t advocate the actions they took",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "242": {
+        "sentence": "i hope i would be able to understand and not make my friend feel pressured into doing anything they did not want to do",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "243": {
+        "sentence": "i was feeling weird the other day and it went away about minutes after i took my metformin",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "244": {
+        "sentence": "i feel doubtful and afraid",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "245": {
+        "sentence": "i was afraid of water when i was young people feel afraid of death because they have never experienced it",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "246": {
+        "sentence": "i feel as confused about life as a teenager or as jaded as a year old man",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "247": {
+        "sentence": "i am feeling very anxious about going to therapy w",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "248": {
+        "sentence": "i feel i would give up the sense of touch feeling is because i am afraid to feel pain or suffering which i admit is probably one of the harder parts of life",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "249": {
+        "sentence": "i started pin pointing faults at home and with relationships feeling left out and confused about my purpose in peoples lives that i had once been close to",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "250": {
+        "sentence": "i make jokes about being happy to get rid of them for the school year but its just because i feel incredibly vulnerable about sharing them with others",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 2
+    },
+    "251": {
+        "sentence": "i feel but distressed is sufficient",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "252": {
+        "sentence": "i feel intimidated by the wide open design and therefore find it hard to write",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "253": {
+        "sentence": "i let myself think about my behaviour towards you when we were children i feel a strange mix of guilt and admiration for your resilience",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "254": {
+        "sentence": "i grabbed him by the collar and pulled him against me in a passionate tonguey kiss feeling his long member slide between my waiting ass cheeks as it pulsed on the frantic bud of my clit",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "255": {
+        "sentence": "i normally find intimidating but shes crazy about tiny little foreign food places and people like her so i feel less socially intimidated when im with her",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "256": {
+        "sentence": "ive been feeling restless inside and i dont understand why",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "257": {
+        "sentence": "i feel threatened by anyone i get this feeling that i want to kill someone",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "258": {
+        "sentence": "i sort of hate glasses because they make my eyes look small and since huge eyes is all i have going for me it was quite an upset but im hoping these bigger frames will make me feel less paranoid",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "259": {
+        "sentence": "im trying to find ways to add more sewing into my schedule without feeling completely overwhelmed",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "260": {
+        "sentence": "i still feel vulnerable and hurt but its manageable",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "261": {
+        "sentence": "i just feel more vulnerable than other people",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 2
+    },
+    "262": {
+        "sentence": "i told him that maybe i just need time to think how ive been feeling indecisive about things lately",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "263": {
+        "sentence": "i left that meeting feeling helpless and betrayed by the very laws that are supposed to protect me and other people in this state",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "264": {
+        "sentence": "i feel uptight my day is complete when hes around i feel so right a little nervs i dream about what we can do date and all the things we can pursue wedding i always dream that your mine very day min",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "265": {
+        "sentence": "i had stated to her the reason i feel so fearful is because i feel unsafe",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "266": {
+        "sentence": "im not feeling anything suspicious really",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "267": {
+        "sentence": "i feel hesitant to do it since i don t have any experience with programming and all",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "268": {
+        "sentence": "i seem to be feeling a little less anxious this week but i sure wish that i could check on her every week at the doctor instead of the that are scheduled",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "269": {
+        "sentence": "i came up with the following i m drawing a blank as to what this is called to help me when i am feeling fearful or attacked",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "270": {
+        "sentence": "i feel a little less fearful about it",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "271": {
+        "sentence": "im feeling wimpy and whiny and generally tired",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "272": {
+        "sentence": "i started feeling like i was being paranoid since it kept happening",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "273": {
+        "sentence": "i over think you think i really feel insecure",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "274": {
+        "sentence": "i feel like its flying by and im afraid im going to miss something",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "275": {
+        "sentence": "i didnt want to feel outcasted as the uptight religious mormon girl nor did i want to feel like i had to remind everyone i did not drink smoke or wear short dresses",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "276": {
+        "sentence": "i al feeling rather agitated and i am not totally sure where it is coming from",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "277": {
+        "sentence": "i sort of feel a bit unsure now as to what to touch upon next",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "278": {
+        "sentence": "i begin to have these doubts my stomach clenches my heart races and i feel fearful",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "279": {
+        "sentence": "i hoped he didn t feel the shiver that ran through me but maybe he did i was startled when he pulled away from me",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 2
+    },
+    "280": {
+        "sentence": "i saw that i had the last spot on the tour and that i was going to be wrapping the whole thing up i must admit to feeling a little intimidated",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "281": {
+        "sentence": "i take lightly but if youre like me you re probably feeling a little skeptical of product that is being sold on the internet as the way to become successful online",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "282": {
+        "sentence": "i began training in january or at least mentally preparing myself to train and can remember specifically feeling apprehensive about the running a spring marathon",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "283": {
+        "sentence": "i feel afraid i hold tighter to my faith and i live one more day and i make it through the rain",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "284": {
+        "sentence": "i feel that pain now and am fearful that i will have to endure that for many years to come",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "285": {
+        "sentence": "i dunno being around him makes me feel like a startled rabbit",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "286": {
+        "sentence": "i have the feeling i am going to be tortured tonight",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "287": {
+        "sentence": "i did feel a little less inhibited in class tonight",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "288": {
+        "sentence": "i might start feeling nervous tomorrow but im not sure",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "289": {
+        "sentence": "i always notice even though she is fabulous at hiding it according to the rest of the world and feel it keenly and am greatly distressed",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "290": {
+        "sentence": "i feel most apprehensive about each week probably because it is the one most likely to unavoidably show me my shortcomings as a runner",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "291": {
+        "sentence": "i could listen for hours without feeling either threatened or the slightest bit shocked",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "292": {
+        "sentence": "i feel like im in a really strange stage of my life right now as im entering my th year",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "293": {
+        "sentence": "i didnt want aubrey to feel pressured or rushed into baptism but then i realized that she doesnt need to have a perfect knowledge in order to be baptized",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "294": {
+        "sentence": "im feeling very uncertain about my future",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "295": {
+        "sentence": "i feel pretty terrified about letting down all those good people kind enough to support my work",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "296": {
+        "sentence": "when i was attacked by a teenage boy and had my wallet stolen",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "297": {
+        "sentence": "i like to finish on a positive note that whenever i feel a bit fearful or down i can just remember something nice about me and rich and it cheers me up",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "298": {
+        "sentence": "im not too psyched about any of those stops but thats kind of a good thing because i wont feel pressured to go see and do everything there is to do and i can just hopefully relax and focus on making it fun for the kids which by extension makes it fun for me",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "299": {
+        "sentence": "i feel compassion for them and understand why they feel insecure",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "300": {
+        "sentence": "i think of who i have left to teach me about myself and i feel a little frightened at the thought that my family changes and moves away from some of the very things i need to know about in order to feel complete",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "301": {
+        "sentence": "i was feeling especially shy and awkward because i didn t know many people there",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "302": {
+        "sentence": "i feel the reader will get confused with because it bounces and uses references from its earliest time period which is like the dawn of time till now",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "303": {
+        "sentence": "i suppose i was moping in my own misery feeling extremely agitated by a lot of people",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "304": {
+        "sentence": "i feel skeptical about it",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "305": {
+        "sentence": "i feel intimidated like i just want to turn around and head back into the safety of my yoga class or hop on the tried and trusty treadmill",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "306": {
+        "sentence": "i was a smoker for years and quit weeks ago right after i finished your book and i cant believe how free i feel i knew that i had to quit but i was terrified of my life without cigarettes",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "307": {
+        "sentence": "i fear that other people ask me about my feelings i am most reluctant to talk about things",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "308": {
+        "sentence": "i guess she was feeling pretty hesitant",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "309": {
+        "sentence": "i ended up eating lots of carbs on both days but i didn t feel as pressured to eat a bunch on the last day",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "310": {
+        "sentence": "i would feel terrified for them and enjoy this movie a little better",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "311": {
+        "sentence": "i feel a remembrance of the strange by justin aryiku falls into the latter category",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "312": {
+        "sentence": "i have a feeling she will sleep through the night more and be a little less agitated",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "313": {
+        "sentence": "i guess avoiding the boundaries conversation with him has me feeling a little unsure about my confidence and strength",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "314": {
+        "sentence": "i feel especially vulnerable to being treated as a second class citizen",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "315": {
+        "sentence": "i had coped for barely twenty four hours before i was feeling wrung out and distraught",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "316": {
+        "sentence": "i have the emotions but have learned that to feel them to let myself become agitated or excited means that my heart and heat jumps the regulated limits of what can be sustained",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "317": {
+        "sentence": "im feeling wimpy about this i know a one year old who has been sent to the old country for a year so the parents can work",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "318": {
+        "sentence": "i shouldn t feel so apprehensive",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "319": {
+        "sentence": "im feeling nervous about it",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "320": {
+        "sentence": "i know it s gross to think that you are putting snail mucus on your face but it s a small price for beauty plus the texture of the product is just like any other face cream so it won t feel weird",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "321": {
+        "sentence": "i was feeling paranoid as fuck thinking people would be out looking for me",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "322": {
+        "sentence": "i said without emotion while feeling a freaked out fearful anxiety welling up in my chest",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "323": {
+        "sentence": "i feel overwhelmed when i think of a country suffering",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "324": {
+        "sentence": "i am such a private person and although i won t be going into anything too personal i m feeling anxious just writing this",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 2
+    },
+    "325": {
+        "sentence": "i want to tell you what im feeling but i dont know where to start i want to tell you everything but im afraid youll break my heart why would something easy be so hard to do",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "326": {
+        "sentence": "im feeling a little vulnerable",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "327": {
+        "sentence": "ive been feeling weird because i am weird",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "328": {
+        "sentence": "i have said this before being a mom has made me feel more vulnerable than i have ever felt before",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 2
+    },
+    "329": {
+        "sentence": "i feel vulnerable when im alone not only because i feel so incapable of defending myself but also because i could go into labour at any point",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "330": {
+        "sentence": "i feel hesitant to share something i know and have experienced personally that can offer hope amp eternal life",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "331": {
+        "sentence": "i feel a hesitant touch at my back and i lean back into the familiarly small hands",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "332": {
+        "sentence": "i feel we should not be threatened by the idea of caring and should care far more often",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "333": {
+        "sentence": "i already feel like im being tortured by not having any",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "334": {
+        "sentence": "i see anything that would cause me to feel fearful or distrustful of him",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "335": {
+        "sentence": "i feel quite scared about my work life balance if i start to work for ken again",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "336": {
+        "sentence": "i always feel pressured to act normal with my eating around family at christmas so yeah ill need to lose weight to be comfortable eating dessert and stuff then",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "337": {
+        "sentence": "i heard it somehow it brings me good feeling strange",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "338": {
+        "sentence": "i feel helpless",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "339": {
+        "sentence": "i rarely feel hesitant to say something sometimes even too much",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "340": {
+        "sentence": "im not feeling pressured to perform athletic moves in order to stay on the field",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 2
+    },
+    "341": {
+        "sentence": "i notice that is generally toward the end of the day that i start feeling really doubtful",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "342": {
+        "sentence": "i run a full computer scan with my avast antivirus it shows no viruses however i m still feeling kind of paranoid about these programs",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "343": {
+        "sentence": "i ask you not to feel pressured by this",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 2
+    },
+    "344": {
+        "sentence": "i still feel tortured by feelings or thoughts or memories",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "345": {
+        "sentence": "i feel so uptight around my family",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "346": {
+        "sentence": "i feel no need to offer it though i do feel a bit suspicious in the area of is she doing this just to try and lump all the people who have bothered to argue cogently with her in with the woman hating misogynists",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "347": {
+        "sentence": "i feel overwhelmed or a little blue usually around that time of the month but i manage those feelings well",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "348": {
+        "sentence": "i suppose i feel neurotic about my birthday because i thought i would be established at this point",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "349": {
+        "sentence": "i feel scared when my father suddenly opens a door",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "350": {
+        "sentence": "im feeling very indecisive about turning eighteen but hey the age does come with its own ups and downs right",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "351": {
+        "sentence": "i didnt feel threatened or concerned really but i wasnt entirely happy about the situation either perhaps instinctively because im usually quite prepared even pleased to speak to a passer by",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "352": {
+        "sentence": "i feel afraid to live alone living far from them",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "353": {
+        "sentence": "i would not feel as shaken if i were appreciated for at least a tiny bit",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "354": {
+        "sentence": "i feel shaken and scared",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "355": {
+        "sentence": "i feel so weird but i guess kind of happy",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "356": {
+        "sentence": "im just feeling bashful whenever i talk to you",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "357": {
+        "sentence": "i think is i told my dad and now he feels skeptical about us",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "358": {
+        "sentence": "i feel shaken or angry that my husband keeps lying to me and is a sexaholic i often start to feel mad at god",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "359": {
+        "sentence": "i can hear the hum you make at the feeling of my warmth and my legs shift a little in a strange need",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 2
+    },
+    "360": {
+        "sentence": "i am feel overwhelmed",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "361": {
+        "sentence": "i think the sooner we do the better well all feel greg im already in a distressed mood mom",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "362": {
+        "sentence": "i do these days that makes me feel a little uncertain about the future the pressures that pierce me deep the feeling of being completely isolated from the world i used to glory in and all the thrills that go with it",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "363": {
+        "sentence": "i didnt say was that strong feelings always make me skeptical at first",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "364": {
+        "sentence": "i guess the finality of my decision and the financial repercussions have me feeling doubtful",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "365": {
+        "sentence": "i even feel strange if i forget a primer and put foundation on my bare skin",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 2
+    },
+    "366": {
+        "sentence": "i feel particularly uncomfortable with how much a driver is looking down on the phone i shout eyes on the prize",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 2
+    },
+    "367": {
+        "sentence": "i became attached early on and feeling the decline in the relationship scared me",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "368": {
+        "sentence": "i was listening to belle and sebastian feeling agitated",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "369": {
+        "sentence": "i feel he became frightened at the thought that i was putting my best foot forward",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "370": {
+        "sentence": "i look at my calendar i feel overwhelmed by all of the appointments and obligations coming up",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "371": {
+        "sentence": "i was to worried about them knowing if i was high or not and feeling a little paranoid and i have never never been that type of person that would think and care about what people think about me and would always focus on what i had to do to get to where i needed to get in life",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 2
+    },
+    "372": {
+        "sentence": "i am feeling like it might look just a little suspicious if i go home and dont meet with him",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "373": {
+        "sentence": "i did feel unsure about it but thanks to l a lot of people liked it",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "374": {
+        "sentence": "i was feeling doubtful and sad about the relationship i have with this man",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "375": {
+        "sentence": "i feel a little suspicious",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 2
+    },
+    "376": {
+        "sentence": "i feel as weird criticizing this game as much as i feel weird praising it",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 2
+    },
+    "377": {
+        "sentence": "i had felt kind of ick but just figured it was nerves or feeling anxious",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "378": {
+        "sentence": "i always feel afraid of telling people because i dont want them to see me differently my self image is very poor and i dont want to transcribe that onto them",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "379": {
+        "sentence": "i feel you see frantic and thus i am afraid",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "380": {
+        "sentence": "i feel confused too",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "381": {
+        "sentence": "i do feel insecure sometimes but who doesnt",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "382": {
+        "sentence": "i feel like flagellating myself like the weird albino priest in angels and demons every time i see his face",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 2
+    },
+    "383": {
+        "sentence": "i feel threatened or anxious i become numb and detatched from my emotions and environment",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "384": {
+        "sentence": "i almost feel hesitant to write about this it s a topic that s so near and dear to my heart",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "385": {
+        "sentence": "im super annoyed cause it hurts all the time cause i cant do my complete manicure and feel like my hands are pretty and i am kind of scared on how long this will take to heal and for my nail to grow again to stick on my finger again",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "386": {
+        "sentence": "i recall seeing leaves falling off a tree set against a grey sky and feeling absolutely terrified",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "387": {
+        "sentence": "i knew i wanted frosting to decorate the cookies and write a message but was thinking of the cream type frosting which uses butter or shortening and feeling a little hesitant about adding all that fat trans fat no less",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 2
+    },
+    "388": {
+        "sentence": "im feeling insecure and sad because i dont know what to do with my book",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "389": {
+        "sentence": "i really feel amp dont be so uptight when expectations of others are met",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "390": {
+        "sentence": "i was left feeling slightly intimidated and overwhelmed",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "391": {
+        "sentence": "i do sometimes feel as if i am a little unsure of who i am and how independent i really am",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 2
+    },
+    "392": {
+        "sentence": "i am feeling apprehensive about this move and worried i have blown all my money that was meant to pay my rego",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "393": {
+        "sentence": "i need her and offers valuable constructive advice when i feel unsure or negative about my writing",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "394": {
+        "sentence": "i first read this book during college and it has helped me cope with the feeling of helplessness and fear of the uncertain future",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "395": {
+        "sentence": "i just feel so unsure of myself and everything in my life",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 2
+    },
+    "396": {
+        "sentence": "stranded in the north of fraser island with a submerged wd hire vehicle",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "397": {
+        "sentence": "i knew just the thing he needed what every guy needs when he s feeling overwhelmed james bond",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 2
+    },
+    "398": {
+        "sentence": "i feel like ive been shaken around a thrown down",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 2
+    },
+    "399": {
+        "sentence": "i see the look of doubt on your face i feel the scorn in your eyes but for anyone skeptical of grits dinner grits please see this as a totally amazing sister to mashed potatoes",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 2
+    },
+    "400": {
+        "sentence": "i really dont think he looks at my blog too often so i feel pretty safe posting it this layout is full of a href http www",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "401": {
+        "sentence": "i recognize that the fear im feeling is not from the lord and does not come from a place that is trusting and hoping only in the lord",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 4
+    },
+    "402": {
+        "sentence": "i was sold more on the feeling than the food at the time but i can still say all beef patties special sauce lettuce cheese pickles onions on a sesame seed bun in under seconds for a free burger",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "403": {
+        "sentence": "i cleaned i walked to work i feel very eco friendly right now and did manual labor with charts",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "404": {
+        "sentence": "ive never behaved like that in front of my husband and i feel a mixture of shame and relief that only the shedding of many tears and saying truthful but hurtful things can bring on",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "405": {
+        "sentence": "i didnt feel anything more than casual thoughts like hes a jerk or wow shes psycho",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 4
+    },
+    "406": {
+        "sentence": "im with my boyfriend and friends i feel fine and genuinely happy but the minute im alone i feel depressed",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 4
+    },
+    "407": {
+        "sentence": "i want to feel happy",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "408": {
+        "sentence": "i feel bedroom rockers and hardcore music buffs will like the smart traditional look and feel to these headphones",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "409": {
+        "sentence": "i believe him when he says it was a mistake i feel hes being sincere but i want him to be sure as to what he wants from me",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "410": {
+        "sentence": "i feel a pleasant little buzz on my tongue and a clean refreshing taste",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "411": {
+        "sentence": "i cant tell you what this feels like on the face but it certainly felt wonderful on my body",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "412": {
+        "sentence": "i feel very lucky to live in a warm home with the three people i love most",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "413": {
+        "sentence": "i feel somewhat brave for posting this photo again",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "414": {
+        "sentence": "i feel sometimes like i want to say things that i am sure will offend",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 4
+    },
+    "415": {
+        "sentence": "i always liked the winter season i feel that im well adapted to cold weather",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "416": {
+        "sentence": "i feel as a child innocent feelings illustrating a",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "417": {
+        "sentence": "i am able to replace fear of people with love for them i feel so much more confident safe happy dare i say invincible",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "418": {
+        "sentence": "i could feel his triumphant smirk at my back",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 4
+    },
+    "419": {
+        "sentence": "i feel brave today heading to amman and beirut by way of istanbul or i feel brave today a href http jessicadickinsongoodman",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "420": {
+        "sentence": "ive been reading her blog for years now and i feel like shes my most faithful reader here",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "421": {
+        "sentence": "ill likely post more on those later but feel free to ask if you have questions",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "422": {
+        "sentence": "i do feel that i need to do something more productive with my days not having the stress of exams has made me feel like i dont have a goal which im working towards if that makes sense",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "423": {
+        "sentence": "i feel like ive been in a more innocent version of a one night stand",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "424": {
+        "sentence": "i feel so honored that they enjoy it enough to create with it",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "425": {
+        "sentence": "i feel really wonderful about myself and love the life i live",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "426": {
+        "sentence": "i first started and i m feeling more confident behind the wheel",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "427": {
+        "sentence": "i cant tell you the last time i have woken up feeling like i slept well",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "428": {
+        "sentence": "i like to think i present myself and the life and times of the working mum to a good standard and if i ever do miss a apostrophe or miss spell a particular word please feel free to call me on it",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "429": {
+        "sentence": "i mane is feeling generous and releases his new lp diary of a trap god for free",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "430": {
+        "sentence": "i feel to support other women with infertility problems this valuable personal counseling is available for a restricted number of individuals",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "431": {
+        "sentence": "i cant help but feel that it is somewhat special",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "432": {
+        "sentence": "i do not feel like supporting this country however",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 4
+    },
+    "433": {
+        "sentence": "im not sure how much each diploma will cost or if its even recognized in this country but its something to make me feel productive and add to my resume when the babys old enough to allow me to go back to work",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "434": {
+        "sentence": "i feel brave again tubing were even going to try ice climbing in nipigon and dog sledding",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "435": {
+        "sentence": "i feel honoured that such a great man claims me as his friend",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "436": {
+        "sentence": "when my mother was tremendous on the phone and we talked for hours she was in a good mood",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "437": {
+        "sentence": "i feel awfully blessed",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "438": {
+        "sentence": "i don t know about you but i m feeling amp blessed",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "439": {
+        "sentence": "i feel a creative mind brings more diversity and new thinking to any job",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "440": {
+        "sentence": "i feel like i should be spending this precious last half hour of ness and doing something fun and interesting to roll into my new year and by not doing so im letting myself down",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 4
+    },
+    "441": {
+        "sentence": "i feel thrilled with your presence in your eyes i feel the belief in peace in sincerity",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "442": {
+        "sentence": "im thankful for music that makes me laugh music that makes me feel strong music that makes me believe in myself",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "443": {
+        "sentence": "i sometimes feel like an artistic redcoat",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "444": {
+        "sentence": "id feel better",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "445": {
+        "sentence": "i was joking around and feeling good and the next hour i would feel horrible",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "446": {
+        "sentence": "i feel like i have a little more control and can help sweet pea better if i know what is ahead",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "447": {
+        "sentence": "i assumed it would feel casual",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 4
+    },
+    "448": {
+        "sentence": "i just want to see him put more effort in making me happy and special and making me feel more assured",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "449": {
+        "sentence": "i feel very satisfied to have gone through this challenge",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "450": {
+        "sentence": "im feeling a little smug too im usually running late for whatever im planning to d",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "451": {
+        "sentence": "i stand in front of mansoor s works i feel obviously that the artistic intention is not to raise the already raised questions of structural linguistics and the deconstructionist clamours that followed it",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 4
+    },
+    "452": {
+        "sentence": "i saw i had a direct message dm on twitter from a former friend jeff who i no longer feel friendly toward",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 4
+    },
+    "453": {
+        "sentence": "i feel really special and important",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "454": {
+        "sentence": "i feel very lucky to have had some alone time with my little one but i am also anxiously awaiting the return of my guys",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 4
+    },
+    "455": {
+        "sentence": "i feel the frames could give the works an elegant appearanc ewhich i am more interested in after movign on from the images created in my final drawing assessment",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "456": {
+        "sentence": "ive survived thanksgiving scouts birthday and preparation for the pinewood derby im feeling pretty good",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "457": {
+        "sentence": "i feel like an ass when i have to ask someone what their delicious looking dessert is made of",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "458": {
+        "sentence": "i love and hug on him and try to make him feel valued so he can grow up a secure man in a world that is constantly shifting",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "459": {
+        "sentence": "i always feel relaxed and happy there",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "460": {
+        "sentence": "i feel very popular and also a little pressure to keep it up which is exactly what i need",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "461": {
+        "sentence": "i talked with the zone leader this morning he listened carefully as i explained what i was feeling and then reassured me that everything i was feeling was okay and normal and that in fact im supposed to be feeling this way right now",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "462": {
+        "sentence": "ive been feeling very mellow this evening",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 4
+    },
+    "463": {
+        "sentence": "i can barely speak at all even though i feel just fine",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "464": {
+        "sentence": "i am feeling stronger recharged and excited to get back into my runs",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "465": {
+        "sentence": "im feeling especially brave and tough ill have to tell the story of scattering his ashes",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "466": {
+        "sentence": "i feel shes just more talented than i am",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "467": {
+        "sentence": "i feel i was so innocent to have only one dream to fill my brain and to be crazy about it",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "468": {
+        "sentence": "i ride because it makes me feel peaceful and alive",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "469": {
+        "sentence": "i feel im back to being that bouncy little chickie i was when i first found the scene but with a lot more depth and understanding of myself and the world around me",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "470": {
+        "sentence": "i feel fantastic now but am terrified of injuring my back again we provide our sizes for the following items",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 4
+    },
+    "471": {
+        "sentence": "i feel very honoured to have been part of the bond family and very much hope i have a chance to work with them again sometime in the future",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "472": {
+        "sentence": "i do feel welcomed",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "473": {
+        "sentence": "i mean great food that holds wonderful memories and will make me feel good when i have it",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "474": {
+        "sentence": "i feel so un smart yo",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "475": {
+        "sentence": "i think the whimsical pop art feel of the place appeals to my artistic sensibilities",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "476": {
+        "sentence": "i have maintained from the outset that i feel the mccanns are innocent of anything to do with the disappearance of their own daughter",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "477": {
+        "sentence": "i also potted up this fuchsia grown from a cutting last year my first attempt at taking cuttings and of which im feeling rather pleased with myself",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "478": {
+        "sentence": "i feel special excitement and happiness",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "479": {
+        "sentence": "i feel like the cute little case is kind of hidden but",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "480": {
+        "sentence": "i wanted to do something different today and that feeling was inside of me so intensely strong",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "481": {
+        "sentence": "i still need to brush my teeth but i have already taken my pills showered and eaten breakfast so i am feeling virtuous for a moment or two",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "482": {
+        "sentence": "i feel so much more comfortable with myself now that im not trying to dress a certain way that isnt really me",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "483": {
+        "sentence": "i had a feeling that he would be the one eliminated but wasn t completely convinced his cooking skillz were da bomb yes i m whipping out the early s lingo",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 4
+    },
+    "484": {
+        "sentence": "i just remember being so fully stressed out and while i had fun i feel it could have been more lively",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "485": {
+        "sentence": "i have a feeling that was because we opted to shoot more photojournalistically and completely prop free which is a personal fave of mine",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "486": {
+        "sentence": "i do feel that running is a divine experience and that i can expect to have some type of spiritual encounter",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "487": {
+        "sentence": "i like to have the same breathless feeling as a reader eager to see what will happen next",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "488": {
+        "sentence": "i was feeling productive",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "489": {
+        "sentence": "i always feel convinced that there is a grimacing flip handled knife or one of those small pearl handled pistols in there",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 4
+    },
+    "490": {
+        "sentence": "i feel reassured that the world is the world i remember",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "491": {
+        "sentence": "i really feel quite honoured to represent my country",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "492": {
+        "sentence": "i feel the need to tell you that phone calls do provide some useful purpose as annoying as they may be",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "493": {
+        "sentence": "i have a feeling i will be making a few more architecturally inspired window quilts this summer",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "494": {
+        "sentence": "my girlfriend sent me a letter with a shiny picture in it",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 4
+    },
+    "495": {
+        "sentence": "i can say that it is happening in the eastern part of the country and that i feel quite safe here",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 4
+    },
+    "496": {
+        "sentence": "i feel like i ve already read every clever profile seen every picture and more importantly gone out on a first date with every guy on okc eharmony match etc",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 4
+    },
+    "497": {
+        "sentence": "i wasnt feeling sociable i really wasnt",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "498": {
+        "sentence": "i feel peaceful and happy about this decision and i am glad and grateful for the remaining three months that i have in mombasa",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "499": {
+        "sentence": "i am feeling pretty fearless",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 4
+    },
+    "500": {
+        "sentence": "i never knew i could feel so valued valued beyond what i ever thought possible",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "501": {
+        "sentence": "i was feeling i half joked ive been undressing you with my eyes for months already the rest of me is eager to share in the fun",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "502": {
+        "sentence": "i was feeling cool that night and she got it right",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 4
+    },
+    "503": {
+        "sentence": "i feel sooo soo lucky",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "504": {
+        "sentence": "i may be feeling more generous than normal but i really think a lot of teams did well in drafting good players at good spots and filling needs",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "505": {
+        "sentence": "i pushed the feeling aside and contented myself with an apple",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "506": {
+        "sentence": "i feel he does appear friendly but to continue looking at his face his eyes i feel they look sinister",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 4
+    },
+    "507": {
+        "sentence": "i feel ecstatic because no more homework",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "508": {
+        "sentence": "i always dread that part of the meeting although dont think i didnt shoot my hand up into the air feeling all superior week when i lost",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 4
+    },
+    "509": {
+        "sentence": "i walk around the farm i always feel so peaceful i end up smiling from the sheer beauty and rightness of everything",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "510": {
+        "sentence": "i bike back to my neighborhood and stop by a mall near my house and pick up a rmb tool set and take my monitor apart lcd wireless card bluetooth card isight camera so that i can bring them just the monitor casing heh i m feeling clever at this point",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "511": {
+        "sentence": "i strongly feel that these are valuable human resources who could actually take the state in the virtuous cycle of development growth prosperity and general well being",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "512": {
+        "sentence": "i just wanna say that the last three months i feel so happy about my blog",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "513": {
+        "sentence": "i am so relieved and excited and i feel confident again",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "514": {
+        "sentence": "i feel gorgeous is a very fitting word to describe the new album in my humble opinion",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "515": {
+        "sentence": "ive been feeling lately that i am much less likeable than i used to be",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "516": {
+        "sentence": "i or lambrusco but the quality is so much higher than a lot of those wines that i feel this is a smart buy for those who like a little sweet and a little bubbly",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "517": {
+        "sentence": "i have a feeling innocent world and i are going to become great friends",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "518": {
+        "sentence": "i feel satisfied only with details and small parts",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "519": {
+        "sentence": "i feel like if i continue i ll start the babble and bore the heck out of anyone reading so i ll just try to finish it with a few thankful thoughts",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "520": {
+        "sentence": "i am keen to incorporate more use of recovery tool and i feel that as a tool this can useful in allowing patient control over their mental health",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "521": {
+        "sentence": "i was doing okay even done some enclosed seams and was feeling quite proud of myself until i realised id done the seams too big",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "522": {
+        "sentence": "i silently chant feeling the calm beginning to return",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "523": {
+        "sentence": "i so much appreciate all of my readers and followers but please feel free to skip this pity party post",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "524": {
+        "sentence": "i feel pretty strongly about not doing a giveaway to gain numbers",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "525": {
+        "sentence": "i have so many bright little faces burned into my memory the kids who made my life feel worthwhile who made me feel glad that i had decided to apply to this program and who made the really difficult days worth it",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "526": {
+        "sentence": "im starting to feel a bit more resolved",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "527": {
+        "sentence": "i folk if im feeling sociable",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "528": {
+        "sentence": "im feeling pretty good but once at the bus stop i start yawning",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "529": {
+        "sentence": "i feel smart and needed",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "530": {
+        "sentence": "i get the feeling that im valued have potential and am very welcome",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "531": {
+        "sentence": "i dont know if i have the strength in me to tackle this again and honestly it feels pretty overwhelming at this point",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 4
+    },
+    "532": {
+        "sentence": "i love feeling brave",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 4
+    },
+    "533": {
+        "sentence": "i ate great and whats even better is that i feel terrific",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "534": {
+        "sentence": "i finish this note not wanting to sound sad i feel positive and happy iv written it down its gone from my head so i can stop dwelling and move on to making it happen",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "535": {
+        "sentence": "i feel the need to pimp this since raini my beloved rocky casting director loves it so much",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "536": {
+        "sentence": "i was feeling determined it didnt take long for me to start nomming on naughty stuff again",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "537": {
+        "sentence": "i feel like i have reached a plateau where im not buying as much as i use to and feeling more satisfied with my wardrobe and personal style",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "538": {
+        "sentence": "i was feeling pretty crampy",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "539": {
+        "sentence": "i kind of messed up the tips on the left hand but its a bit harder to stamp backwards and upside down but i feel that it still looks pretty cute or should i say delicate to me",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "540": {
+        "sentence": "i hope she s feeling ok",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 4
+    },
+    "541": {
+        "sentence": "i also got a chance to watch my cousin dance in the royal opera house and i must say i was feeling so proud i got teary eyes on the beginning but shhhhhhh its a secret",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "542": {
+        "sentence": "i make them feel valued and included even when we don t see each other often that it s one of my superpowers",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "543": {
+        "sentence": "i feel like im back in my element and very pleased to be surrounded by adorable tiny garments",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "544": {
+        "sentence": "i feel what i m thinking so she can be reassured about what she means to me",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "545": {
+        "sentence": "i express my true feelings about such a wonderful experience",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "546": {
+        "sentence": "i feel safe and accepted",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "547": {
+        "sentence": "i feel like that s because i didn t grow up in cliques at school like in movies there s the popular girl",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "548": {
+        "sentence": "im feeling better than expected",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "549": {
+        "sentence": "i had seen a solopgangfor to see the love in my woman s eyes feel the touch of a precious barnog know a mother s love",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "550": {
+        "sentence": "i make myself feel useful by fucking a guy",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "551": {
+        "sentence": "i feel respected and secure where i can journey toward loving and be loved in return",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "552": {
+        "sentence": "i know he does the same thing for so many passersby i feel special truly welcome in his country",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "553": {
+        "sentence": "i feel all mellow right now but i dont think i have anything on my mind worth writing about",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 4
+    },
+    "554": {
+        "sentence": "ive been thinking about what it is that drives me not only with fashion as pretentious as this is gonna make me sound i am studying fashion design so i do feel its kinda vital to understand what im trying to do there but in life as a whole",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "555": {
+        "sentence": "i also intended to study but that didn t happen either so here i am feeling a little less virtuous amp holier than thou than i would if i had actually done something constructive over the past week",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "556": {
+        "sentence": "i went blonde i was feeling adventurous and a little lost in who i was as a person",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "557": {
+        "sentence": "i feel the cool night air against my face",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 4
+    },
+    "558": {
+        "sentence": "i suffer from very low confidence and im always looking for ways to come across more confident and feel more outgoing in myself",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "559": {
+        "sentence": "i feel artistic because theres a ad for a really nice slr digital camera on the side of my webpage and thats the only reason",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "560": {
+        "sentence": "i feel passionate about and want to convey in my stories are not suburban north america but the truths of who god is are bigger than geography",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "561": {
+        "sentence": "im very very very very sorry i havent been feeling very well",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "562": {
+        "sentence": "i don t feel particularly passionate as i once did and my goals are changing and evolving quickly",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "563": {
+        "sentence": "i felt rich being able to insist on paying more than the asking price the shop assistant was obviously pleased at being able to boost the takings for the charity and i hope the generous person who donated the easel to the shop is also feeling rich",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "564": {
+        "sentence": "i am doing this namely for myself but i feel that anything i write might be useful to someone else",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "565": {
+        "sentence": "i was sitting on my rear feeling proud of myself for being on top of my game for once i realized that i shouldn t pass up an opportunity to share something i ve learned from the men in my life that get to celebrate father s day starting with my dad",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "566": {
+        "sentence": "i feel like the image is compromised and immediately not as successful",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 4
+    },
+    "567": {
+        "sentence": "i want my kids to learn from me it is that i feel deeply that we are all called to something and that something is your precious gift to be embraced loved and cherished",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "568": {
+        "sentence": "i always appreciate them and please feel free to become a follower and come back and visit again soon",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "569": {
+        "sentence": "i feel more like the girl i was when i was at i was fearless excited for life and discovery",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "570": {
+        "sentence": "i would then plunge into the icy depths feeling invigorated and invincible",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 4
+    },
+    "571": {
+        "sentence": "i am feeling pretty excited about this",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "572": {
+        "sentence": "i grow learn more and mature a little more which really makes me feel a sense of joyful peace within",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "573": {
+        "sentence": "i was feeling pretty relaxed by the time i boarded the very new looking airbus and headed into the hazy sky en route to honolulu",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "574": {
+        "sentence": "my last genetices midterm a decent grade",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "575": {
+        "sentence": "i am feeling confident to pursue multiplayer flash games next on my agenda",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "576": {
+        "sentence": "i feel that all my ducks are in a row and i can actually rest assured and assuredly rest that i have everything in as good an order as i can possibly make it",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "577": {
+        "sentence": "i feel as if today was a positive gift delivered to us teachers on a very stressful week",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "578": {
+        "sentence": "i had it in the bag because i was still feeling strong",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "579": {
+        "sentence": "i male are stupid first for woman cry babies and should get over it and you feel really cool for putting the stupid men in their place",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "580": {
+        "sentence": "i feel so safe and tucked away",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 4
+    },
+    "581": {
+        "sentence": "i feel like i can play with the work more than if it was trying to be some precious expensive masterpiece",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 4
+    },
+    "582": {
+        "sentence": "i went home from the bar and crashed at waking up at this morning feeling mostly fantastic",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "583": {
+        "sentence": "i think we ve all known the tyrant he dedicates his whole life to making money so he can use it to feel superior and control those in his life",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 4
+    },
+    "584": {
+        "sentence": "i hate feeling like this this is bullshit ok i m so done bye",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 4
+    },
+    "585": {
+        "sentence": "i trust he has a plan and if i stay true to and listen to the promptings in my heart i feel assured that everything will be okay and will be worked out for his plan",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "586": {
+        "sentence": "i also feel fairly confident about how i made a realization realization made with the help of dr",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "587": {
+        "sentence": "i feel ecstatic and happy and now anxious",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "588": {
+        "sentence": "i was really struggling to run with the discomfort i was feeling but was determined to continue as the crowds on the bridge are massive and i didnt want to be one of the first people they saw walking or stopping",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 4
+    },
+    "589": {
+        "sentence": "i am constantly overwhelmed by the feeling that i am not smart enough not pretty enough not nice enough not talented enough and worst of all that i am not doing enough to make any of these things better",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 4
+    },
+    "590": {
+        "sentence": "i feel so invigorated by the sunshine",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "591": {
+        "sentence": "i don t know how i feel about today because part of me is convinced that i am making this so much more difficult than it actually is or as mehow casually remarks in the april infield insider getting out of the box you are in that was never there in the first place",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 4
+    },
+    "592": {
+        "sentence": "i feel like this shows the change that many countries have taken and that many countries are on the way to making this decision that includes supporting and increasing women in all areas of life",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "593": {
+        "sentence": "i feel valued by just contributing what i know of and share what id discovered with others",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "594": {
+        "sentence": "im feeling the need for a cute little monogrammed one in green for mommy",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "595": {
+        "sentence": "i feel like it would be too clever and get into a ton of things all the time",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 4
+    },
+    "596": {
+        "sentence": "i feel getting or gifting a life time subscription is vital",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "597": {
+        "sentence": "i meet up with the team i don t feel welcomed or accepted",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 4
+    },
+    "598": {
+        "sentence": "i envy those couple who cant wait to get married and feel so pleased that they are eventually married",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "599": {
+        "sentence": "i keep telling myself ill feel like celebrating when ive passed my boards date still to be determined",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 4
+    },
+    "600": {
+        "sentence": "i feel pretty terrible physically today",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "601": {
+        "sentence": "i feel burdened by my own expectations",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "602": {
+        "sentence": "i feel like i want to make something but the house is so messy and i am still finishing up christmas gift knitting",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "603": {
+        "sentence": "im feeling discouraged sad angry afraid of tomorrow ect",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "604": {
+        "sentence": "i often feel that everything around me is so vain and purposeless",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "605": {
+        "sentence": "i feel a bit lonely just writing this because its not face to face with someone and i cant get feedback",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "606": {
+        "sentence": "i guess the bottom line is i feel like damaged goods and i m not sure how to fix that or if it is even fixable",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "607": {
+        "sentence": "i feel this perverse pleasure in knowing how were so much the opposite of everything youre supposed to do",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "608": {
+        "sentence": "i felt myself shrinking and feeling horrible about myself",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "609": {
+        "sentence": "i was worried that it would be awkward and i would feel lonely",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 5
+    },
+    "610": {
+        "sentence": "i seriously feel like im becoming more and more boring everyday",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "611": {
+        "sentence": "im feeling a bit weepy today",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "612": {
+        "sentence": "i feel also just drained",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "613": {
+        "sentence": "i had to sacrifice my comfort so he wont feel unwelcome",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "614": {
+        "sentence": "i feel stupid img width height src http voicesfromkrypton",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "615": {
+        "sentence": "i didnt expect to feel so disheartened about his departure but i really really do",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "616": {
+        "sentence": "i think that when we say i feel so alone in this or i feel like i am facing this all alone we dont really mean what we say",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "617": {
+        "sentence": "i feel the only news which soothes the troubled minds is the news from uk",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "618": {
+        "sentence": "i am right after my make up done i usually don t wear foundation so i feel like i look fake in the pictures",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "619": {
+        "sentence": "i cant find it in my heart to feel the least bit disappointed for having missed it",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "620": {
+        "sentence": "i love the idea of the white blouse under the jumper because i feel the jumper would be too boring without a collar and with the pink spiked necklace underneath the collar i think this would give the jumper a nice touch",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "621": {
+        "sentence": "i know that i should feel some sort of melancholy but i don t",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "622": {
+        "sentence": "i wont lie im a little worried and nervous and i feel inadequate for the job but ill just do my best thats all my heavenly father wants of me",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 5
+    },
+    "623": {
+        "sentence": "i started feeling ugly and started all over again",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "624": {
+        "sentence": "i feel remorseful when i act the drunken fool too",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "625": {
+        "sentence": "i appreciate how clean their lifestyles are even though i admit there were a few moments where the complete aversion to substances sex made me feel a little repressed",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "626": {
+        "sentence": "i feel the compulsion to get low",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "627": {
+        "sentence": "i feel totally ignored and excluded",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "628": {
+        "sentence": "i had been feeling lousy but feeling a little more normal brought so many small things into focus and everything seemed wonderful",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "629": {
+        "sentence": "i hope the two of you don t feel it was all in vain",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "630": {
+        "sentence": "i have never spent that much on any cosmetic product before and i feel foolish for doing so but i love the way this stuff feels on my skin",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "631": {
+        "sentence": "i need money cause i owe sooooo many people money and i cant pay them back without feeling guilty for taking money from dad",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "632": {
+        "sentence": "i feel sorry for them",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "633": {
+        "sentence": "i suppose most of my writing emerges out of some feeling of emotional urgency so there is usually a sense of darkness",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "634": {
+        "sentence": "i felt empowered telling him how it had affected me how i had come close to suicide because of the severe distress it had caused me to continue to feel long after the unpleasant encounter where what i felt was disregarded completely",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "635": {
+        "sentence": "i know if i do ill get guilted about making her feel unwelcome",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "636": {
+        "sentence": "i do not want others to feel unhappy just because they have to accommodate to me",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "637": {
+        "sentence": "i a href http feeling groggy",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "638": {
+        "sentence": "i feel and however tragic their situation that s no reason to increase the wage",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "639": {
+        "sentence": "i feel like i am being punished for something that i didn t even do",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "640": {
+        "sentence": "i don t talk about it a lot but a majority of my time is spent at work and at work i m feeling generally unhappy lonely frustrated and even a little bitter from past events that just won t go away",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "641": {
+        "sentence": "i can finally stop feeling listless and like a waste of space",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "642": {
+        "sentence": "i look normal even when i feel terrible and it really is hard to hear someone say oh you look so good",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "643": {
+        "sentence": "i set off to drive back to derbyshire on friday afternoon i felt so emotional and suddenly didnt want to leave its a funny feeling being homesick for a place before youre even out of the county borders but it does make going back all the more special",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "644": {
+        "sentence": "i feel disturbed today",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "645": {
+        "sentence": "i already did feel deprived when after claire was born i reacted to the epidural and experienced extreme shakes for a couple of hours and was unable to hold her during that special quiet alertness newborns experience",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "646": {
+        "sentence": "i feel i might have been too gloomy about it",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "647": {
+        "sentence": "i hate feeling so needy in need of approval in need of money in need of a direction in need of both physical and mental strength even in need of a particular someone in need of knowing what i lack and need",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "648": {
+        "sentence": "i hear are owners who feel victimized by their associations the associations attorneys or the property manager",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "649": {
+        "sentence": "i feel like screaming and if she was ugly",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 5
+    },
+    "650": {
+        "sentence": "i feels so lame",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "651": {
+        "sentence": "im feeling completely idiotic by not being ablo to contribute",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "652": {
+        "sentence": "im feeling a but of melancholy today a bit of sadness but i also feel that the sadness is ok",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "653": {
+        "sentence": "im feeling awful because we hung out with my friend and her new baby the day before",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "654": {
+        "sentence": "i guess yelp wouldnt be a useful website if people only wrote positive reviews so i feel kind of lame about it",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "655": {
+        "sentence": "i cafeteria i sit sitting myself feels hurt scared",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 5
+    },
+    "656": {
+        "sentence": "i feel like an ungrateful ass a href http thisisntcuteanymore",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "657": {
+        "sentence": "i am limiting myself to what i can reasonably do without causing greater injury but i have to do some sort of physical exercise or i start to feel horrible about myself",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "658": {
+        "sentence": "i feel a little bit depressed for that reason alone",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "659": {
+        "sentence": "i also feel like i have been keeping myself intentionally stupid behind slow in the past ive known that keeping up with gaga would require getting up to light speed which transforms you into an artist and im ready to do that now an hold nothing back",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "660": {
+        "sentence": "i would feel myself being a little bit repressed in my creativity and ideas would not come to me as easily",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "661": {
+        "sentence": "i could listen to those words and suddenly not feel so incredibly helpless",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "662": {
+        "sentence": "i wanna scream out my feelings that i keep until it bleeds the life is sometimes prejudiced it kills happiness thus it becomes even worst feeling like the life is now meaningless why should i be the victim",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "663": {
+        "sentence": "i feel troubled over",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "664": {
+        "sentence": "im feeling awful this afternoon",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "665": {
+        "sentence": "i know that next time i get feeling all needy and want something no matter how petty i am going to say so",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "666": {
+        "sentence": "i had that kinda feeling but ignored it",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "667": {
+        "sentence": "i feel groggy but ok get up and leave the house with a luxurious baby free day in the office ahead of me",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "668": {
+        "sentence": "im simply feeling just a little unhappy about the whole skinnyg and even the charming customer provider hasnt made that go away",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "669": {
+        "sentence": "i feel that the director editor missed a teachable moment when tiphany makes her comments about it being nice to feel like everyone else",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "670": {
+        "sentence": "im suddenly feeling lighter less burdened by the weight of my life",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "671": {
+        "sentence": "im feeling lame about my progress is to look at my pics that ive taken",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "672": {
+        "sentence": "ive been going to these liquor stores all my life and i still feel a bit dirty walking into one like im doing something i shouldnt be",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "673": {
+        "sentence": "i feel rotten and my frustration manifests as annoyance and anger but yet they still keep on helping",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "674": {
+        "sentence": "i love you all d pagetitle superman mereka penyeri my life without them i feel like blank sheet of paper",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "675": {
+        "sentence": "i can just remember that when im feeling ungrateful that would be great",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "676": {
+        "sentence": "i went to bed and woke up without the fever but with a horrible headache sore throat still ears feeling plugged up and aching all over",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 5
+    },
+    "677": {
+        "sentence": "i feel horrible i know this is a bad situation but please dont judge me i really feel bad and the age of consent is in texas so our relationship is legal",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "678": {
+        "sentence": "i was feeling stressed and a little lonely earlier and now i feel stressed lonely and sick",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "679": {
+        "sentence": "i feel like the awkward outsider and start to feel homesick",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "680": {
+        "sentence": "i am still feeling gloomy and down",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "681": {
+        "sentence": "i consider it a social and political duty to defend porn but as the world unravels around this company of sex industry workers i feel doomed is this the inevitable fate of porn personnel",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "682": {
+        "sentence": "i feel shame on the dirty parties it should be a fair fight when we let foreign workers decide for our future and the international knows it sorry but malaysia will be like those third world countries soon",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "683": {
+        "sentence": "i feel can be blamed on the music",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 5
+    },
+    "684": {
+        "sentence": "i am talking purely about feeling here but i just didnt feel that emotional when the boy was killed",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "685": {
+        "sentence": "ive made it through a week i just feel beaten down",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "686": {
+        "sentence": "i often feel disillusioned but i look upon it as a test of will and a test of character",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "687": {
+        "sentence": "i more important than going fun ipad strategy games original boots from ugg wear ugg boots this winter low cost ugg boots uggs need to get washed inside they are also lightweight so you won t feel burdened with them speed up finances with payday loans payday loans the monthly solution for you",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "688": {
+        "sentence": "i am feeling a little sorry for myself and worse for him",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "689": {
+        "sentence": "i hate the feeling of being disliked and it seems as though its very common for me",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 5
+    },
+    "690": {
+        "sentence": "i went crazy non stop dancing at rouge with her only because the live band was very good i was feeling very troubled and wanted to dance my problems away",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "691": {
+        "sentence": "i fully understand the frustration that many fans are feeling but as a target blank href http twitter",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "692": {
+        "sentence": "i have a confession to make and i feel so rotten about this",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "693": {
+        "sentence": "i still feel groggy and my stomach is still cramping and im still bleeding from the biopsies i feel like ive been given an opportunity",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "694": {
+        "sentence": "i am feeling a little rejected by my sister",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "695": {
+        "sentence": "im feeling really stressed today about the state of the house",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "696": {
+        "sentence": "i have also known the pain of feeling worthless too broken too scarred to ever span style mso bidi font size",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "697": {
+        "sentence": "i feel foolish for how much i ve analyzed this one solitary choice to go or not to go",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "698": {
+        "sentence": "i feel like ive been to submissive and let too many people just walk over me",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "699": {
+        "sentence": "i say i feel alone br style color line height",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "700": {
+        "sentence": "im trying to focus on not feeling sorry for myself and not being upset over the loss of a material possession",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "701": {
+        "sentence": "i can peruse a few pages before i feel that dull headache building at the base of my skull and by that point i m kicking myself for bringing on a dreaded case of car sickness",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 5
+    },
+    "702": {
+        "sentence": "i was beginning to feel defeated",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "703": {
+        "sentence": "i do not feel unhappy miserable wretched glum gloomy forelorn or heartbroken",
+        "generated_string": "None",
+        "predicted_label": -1,
+        "label": 5
+    },
+    "704": {
+        "sentence": "i was feeling so rotten about it",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "705": {
+        "sentence": "i feel as one with the trail without being totally punished by it",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "706": {
+        "sentence": "i dont know if i should let go and feel that vain or should i wait and stay in vain",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "707": {
+        "sentence": "i should have been at the pub instead of which i stayed at home feeling morose and depressed",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "708": {
+        "sentence": "i feel foolish and desperate almost for feeling so strongly about this",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "709": {
+        "sentence": "im inclined to think his feeling disturbed is at least partly due to the manifest problems with the tactic",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "710": {
+        "sentence": "i started this blog is because i was desperately lonely and i wanted someone to know how i was feeling all of the ugly thoughts and emotions",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "711": {
+        "sentence": "i feel a bit depressed",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "712": {
+        "sentence": "i feel like weve been doomed from the start and yet were still together two years later",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "713": {
+        "sentence": "ive been feeling an awful lot lately",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "714": {
+        "sentence": "i was stone heavier and feeling hopeless",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "715": {
+        "sentence": "i do feel that you are a little needy because of the tone in your note to me",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "716": {
+        "sentence": "i refuse to stay in this place we all have moments of feeling exhausted from very hard work and needing some validation in return",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "717": {
+        "sentence": "i never make her separate from me because i don t ever want her to feel like i m ashamed with her",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "718": {
+        "sentence": "i actually feel lame because its such a much lighter workout than the px but im able to push harder and i dont dread it so much",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "719": {
+        "sentence": "ill feel less burdened and confused sighs",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "720": {
+        "sentence": "i feel like since i missed out on so much school my brain is craving knowledge of any form",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "721": {
+        "sentence": "im feeling especially lonely",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "722": {
+        "sentence": "i am under pressure at the place i spend most of my week on past experience i will tend to feel more unhappy for longer periods",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "723": {
+        "sentence": "i feel kind of ashamed when i write down things like sat on the couch and watched antm marathon",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "724": {
+        "sentence": "i was feeling really awful by afternoon",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "725": {
+        "sentence": "i feel like a useless bastard",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "726": {
+        "sentence": "i feel genuinely stressed with work",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "727": {
+        "sentence": "i was feeling so jaded i still am from all the sep preparation which for the most part progress has been moribund that i didn t feel like going on sep anymore",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "728": {
+        "sentence": "id just had a terrible nightmare and was feeling a little disturbed",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "729": {
+        "sentence": "i know how u feel i hated how people say to just stop thinking about it but try to get help and distract yourself also try to get ur anxiety out in a healthy or helpful way",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "730": {
+        "sentence": "i was made to feel like a pathetic piece of shit because i suffer from a mental illness multiple actually",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "731": {
+        "sentence": "i hated feeling inadequate to meet their needs",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "732": {
+        "sentence": "i will not consider homeschooling unless i feel we have exhausted every other option if i homeschool it will be temporary and my children will participate in non homeschooling activities as much as possible",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "733": {
+        "sentence": "i feel disturbed when i see people break into pieces right in front of me because of love",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 5
+    },
+    "734": {
+        "sentence": "i am feeling really weepy today i am sure i will feel better tomorrow xxx",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "735": {
+        "sentence": "i feel like a low life mooching off everyone",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "736": {
+        "sentence": "i guess when you are constantly feeling unhappy around the person it is a sign to you to remove this person from your life",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "737": {
+        "sentence": "i feel desperately unhappy if this is me missing richard then i can t handle it it s too much i ve had enough of it i m a mess i know it s not me i still feel like myself",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "738": {
+        "sentence": "i feel like highschool is making me unhappy",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "739": {
+        "sentence": "i always seem to feel im running on empty",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "740": {
+        "sentence": "i feel exhausted and just want to be taken care of",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "741": {
+        "sentence": "i just feel rejected by him over and over which is just weird",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "742": {
+        "sentence": "im tired of feeling unhappy about things and unmotivated",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "743": {
+        "sentence": "i should feel awful about the nonexistence of gods",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "744": {
+        "sentence": "i feel ashamed and so i tried my very best to help them",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "745": {
+        "sentence": "i stick to my values i feel like i broke my promise",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "746": {
+        "sentence": "i feel burdened by responsibilities and pressures",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "747": {
+        "sentence": "i love my tango family sometimes especially when i m feeling ugly and awkward and like an outsider i need something from tango that i can t get when i know everyone at the milonga",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "748": {
+        "sentence": "im not trying to sound so depressed or sad or heartbroken but feeling all shitty once in a while is just human",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "749": {
+        "sentence": "i would feel miserable but i believe this misery comes from me not placing my faith in the works of christ",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "750": {
+        "sentence": "i feel horrible about wanting sonipro amp source geekparty linkedin a target blank title share on tumblr rel nofollow href http www",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "751": {
+        "sentence": "i feel you in every vain in every beating of my heart each breath i take pagetitle behind blue eyes",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "752": {
+        "sentence": "i feel less assaulted by my inadequacies under grey skies on rainy days",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 5
+    },
+    "753": {
+        "sentence": "i might add that i feel dismayed whenever i see christians posting links to such apologetic drivel as my online friend did because it only acts as a disclaimer which boldly advertises their own stupendous ignorance and incredulity",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 5
+    },
+    "754": {
+        "sentence": "i had been taught very young that i had deserved what i got that what i was feeling was unimportant overemotional and attention seeking",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "755": {
+        "sentence": "i often feel this is a very unfortunate flaw that i possess",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "756": {
+        "sentence": "im feeling somewhat sleep deprived and dreading my alarm going off tomorrow morning",
+        "generated_string": "C",
+        "predicted_label": 2,
+        "label": 5
+    },
+    "757": {
+        "sentence": "i am kind of feeling melancholy because of the recent tragedy in bontoc you know when we were there you do get the feeling that every turn is the last turn you are ever going to make in your life",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "758": {
+        "sentence": "im so full of feeling i can easily believe i must be sentimental",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "759": {
+        "sentence": "i feel beautifully emotional knowing that these women of whom i knew just a handful were holding me and my baba on our journey",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "760": {
+        "sentence": "ill be darned if i will feel shamed for caring about the blogging community",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "761": {
+        "sentence": "i feel depressed my old sexual demon returns and that banishes my despair in mad displays of wild exhibitionism april part two a href http newrhinegargoyle",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "762": {
+        "sentence": "ive had a dry spell of inspiration and just this overall sense of feeling that i have lost touch with all the little things ive always loved",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "763": {
+        "sentence": "i found myself feeling very sorry for quell as dodd deceives him for his own personal benefit",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "764": {
+        "sentence": "i hate living under my dads roof because it gives him an excuse to be an asshole to me because hes providing for me to live here i think he feels that he needs to make me feel as unwelcome as possible so ill leave",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "765": {
+        "sentence": "i to feel unwelcome at her apartment certainly not",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "766": {
+        "sentence": "i feel hated and i feel i cant do anything right",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "767": {
+        "sentence": "i am feeling a bit discouraged but am hopefull the bees will know what to do",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "768": {
+        "sentence": "i feel an emotional reaction but a lot of times that emotion is accompanied by a physical reaction as well",
+        "generated_string": "A",
+        "predicted_label": 0,
+        "label": 5
+    },
+    "769": {
+        "sentence": "i feel victimized by the drag on our country with heads in the sand traditionalists i hesitate to call them conservatives for fear of offending real honest to god conservatives who still think the world was created years ago and that stuff like skeletal remains are some kind of hoax",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "770": {
+        "sentence": "i feel a little hopeless sometimes",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "771": {
+        "sentence": "i still cant make it for longer than a half hour in the office before feeling awful and having someone drive me home but i feel perfectly fine when im sitting on my butt on the couch all day",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "772": {
+        "sentence": "i wasnt mad at him i was mad at j for making me feel unimportant",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "773": {
+        "sentence": "i feel jaded about everything",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "774": {
+        "sentence": "i feel so dull and drowsy all the time",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "775": {
+        "sentence": "i feel lonely i reach out and call my sister or my mom but neither one was available",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "776": {
+        "sentence": "i do think about certain people i feel a bit disheartened about how things have turned out between them it all seems shallow and really just plain bitchy",
+        "generated_string": "B",
+        "predicted_label": 1,
+        "label": 5
+    },
+    "777": {
+        "sentence": "i truly feel sorry for them",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "778": {
+        "sentence": "i can send my children to a private school and i don t have to apologize explain or feel embarrassed about this choice",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "779": {
+        "sentence": "i was feeling regretful that i made contact with someone with whom i need to keep distance",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "780": {
+        "sentence": "i am so trying to understand why my feelings should be ignored",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "781": {
+        "sentence": "i feel extremely gloomy and confused",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "782": {
+        "sentence": "i feel so fucking tragic",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "783": {
+        "sentence": "i know how you feel i m sorry you feel like that",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "784": {
+        "sentence": "i still cant shake the feeling that i might be unwelcome",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "785": {
+        "sentence": "i dont have to know how or why all i know is that im building good habits without feeling deprived in any way",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "786": {
+        "sentence": "ive been at the lowest ive ever been feeling really shitty about myself",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "787": {
+        "sentence": "i arrived home with a strange feeling of happiness and discontent",
+        "generated_string": "E",
+        "predicted_label": 4,
+        "label": 5
+    },
+    "788": {
+        "sentence": "i feel heartbroken for bryan",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "789": {
+        "sentence": "i cant help but feel helpless and overwhelmed by the mistakes ive made",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "790": {
+        "sentence": "i feel like theres nothing in my life empty",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "791": {
+        "sentence": "i feel soo lonely",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "792": {
+        "sentence": "i want to avoid feeling disliked",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "793": {
+        "sentence": "ive been feeling a little burdened lately wasnt sure why that was",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "794": {
+        "sentence": "i am excited to be introduced to a new kind of library environment but at the same time i am feeling stressed about it because it means that i am not really getting a holiday",
+        "generated_string": "D",
+        "predicted_label": 3,
+        "label": 5
+    },
+    "795": {
+        "sentence": "i dont think thats what ill do because i feel its just really awkward",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "796": {
+        "sentence": "i know that in the feeling lonely isolated teary states i have many that stand with me",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "797": {
+        "sentence": "im starting to feel unwelcome in there",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    },
+    "798": {
+        "sentence": "ill start with the one about interlochen i see jonathan the boy who asked me out and was a freak and i used to like him until i realized how stupid he was and i sang a recording for him and i feel so regretful of the whole ordeal with him and yeah",
+        "generated_string": "G",
+        "predicted_label": 6,
+        "label": 5
+    },
+    "799": {
+        "sentence": "i feel as though this was a project we missed in february or last years february",
+        "generated_string": "F",
+        "predicted_label": 5,
+        "label": 5
+    }
+}
