@@ -1,0 +1,7 @@
+{
+  "input_dim": 1000,
+  "hidden_dim1": 128,
+  "hidden_dim2": 64,
+  "num_classes": 7,
+  "dropout": 0.1
+}
